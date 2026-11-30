@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T17:43:06",
-  "source_generated_at": "2026-11-27T15:20:06.192475+00:00",
+  "generated_at": "2026-11-30T17:21:44",
+  "source_generated_at": "2026-11-30T15:20:05.580293+00:00",
   "mode": "daily_analysis_site_export",
   "oracle_model": "gpt-5.5",
   "title": "Portfolio news scan complete",
@@ -34,21 +34,409 @@
     "held_position_updates": []
   },
   "general": {
-    "summary": "General analysis is macro-first: 0 macro headline(s), 0 macro event(s), 0 direct company event(s), 0 generated read-through candidate(s), 0 read-through theme observation(s), ThetaData status=ok.",
+    "summary": "General analysis is macro-first: 1 macro headline(s), 0 macro event(s), 0 direct company event(s), 15 generated read-through candidate(s), 1 read-through theme observation(s), ThetaData status=ok.",
     "source_artifact": "data/gpt_news_discovery/latest.json",
-    "generated_at": "2026-11-27T14:40:05.444536+00:00",
+    "generated_at": "2026-11-30T14:40:06.086541+00:00",
     "macro_climate": {
-      "status": "no_macro_evidence",
-      "price_snapshot": null,
-      "price_moves": {},
-      "tone": "unknown",
-      "headlines": [],
-      "summary": "No current macro market-climate evidence was available in the bounded discovery artifact."
+      "status": "ok",
+      "price_snapshot": {
+        "title": "Market price snapshot: SPY 731.73 (+0.47% last close); WTI oil 84.69 (+1.94% last close); Gold 3641.50 (+0.05% last close)",
+        "url": "yfinance://SPY,CL=F,GC=F",
+        "published_at": "2026-11-30",
+        "snippet": "Macro context only. Use this with Fed, geopolitical, oil, and gold headlines to infer sector read-throughs; do not treat ETFs or commodities as stock picks.",
+        "category_hint": "macro_market_climate"
+      },
+      "price_moves": {
+        "SPY": 0.47,
+        "WTI oil": 1.94,
+        "Gold": 0.05
+      },
+      "tone": "mixed",
+      "headlines": [
+        {
+          "title": "Weekly market commentary - BlackRock",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+          "published_at": "2026-11-23",
+          "snippet": "Weekly market commentary &nbsp;&nbsp; BlackRock",
+          "category_hint": "macro_market_climate"
+        }
+      ],
+      "summary": "Market price snapshot: SPY 731.73 (+0.47% last close); WTI oil 84.69 (+1.94% last close); Gold 3641.50 (+0.05% last close) 1 macro headline(s) cover rates, geopolitics, oil, gold, or broad market climate. Deterministic macro tone: mixed."
     },
     "market_wide_events": [],
     "notable_company_events": [],
-    "read_through_candidates": [],
-    "theme_observations": [],
+    "read_through_candidates": [
+      {
+        "ticker": "CEG",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: CEG could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.68,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: NVDA could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "AVGO",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: AVGO could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MU could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "MTZ",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MTZ could benefit from data center ai infrastructure via engineering, construction, and electrical contracting demand from data-center buildouts.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "builders_engineering",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "ETN",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: ETN could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "POWL",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: POWL could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "VST",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: VST could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "BE",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: BE could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "OKLO",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: OKLO could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: AMD could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "MRVL",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MRVL could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "LITE",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: LITE could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "COHR",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: COHR could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      },
+      {
+        "ticker": "BELFB",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: BELFB could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "CEG",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ]
+      }
+    ],
+    "theme_observations": [
+      {
+        "theme_id": "data_center_ai_infrastructure",
+        "trigger_title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+        "trigger_url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592",
+        "matched_patterns": [
+          "data center"
+        ],
+        "generated_beneficiaries": [
+          {
+            "ticker": "ACM",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "PWR",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "MTZ",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "J",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "ETN",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "VRT",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "GEV",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "HUBB",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "POWL",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "CEG",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "VST",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "NRG",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          }
+        ],
+        "training_label": null
+      }
+    ],
     "theta_market": {
       "status": "ok",
       "latest_scan_date": "2026-08-12",
@@ -68,9 +456,506 @@
       "bearish_flow": [],
       "held_overlap": []
     },
-    "new_tickers": [],
+    "new_tickers": [
+      "AMD",
+      "AVGO",
+      "BE",
+      "BELFB",
+      "CEG",
+      "COHR",
+      "ETN",
+      "LITE",
+      "MRVL",
+      "MTZ",
+      "MU",
+      "NVDA",
+      "OKLO",
+      "POWL",
+      "VST"
+    ],
     "portfolio_read_throughs": [],
-    "scored_picks": [],
+    "scored_picks": [
+      {
+        "pick_id": "04d0be0a1527a639",
+        "ticker": "MTZ",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MTZ could benefit from data center ai infrastructure via engineering, construction, and electrical contracting demand from data-center buildouts.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "1ad3d3d1215d0a9d",
+        "ticker": "ETN",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: ETN could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "040e3169a67958ff",
+        "ticker": "POWL",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: POWL could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "be8148b2d10bfa20",
+        "ticker": "CEG",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: CEG could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.68,
+        "theta_adjusted_confidence": 0.68,
+        "pick_score": 33,
+        "pick_score_reason": "theta-adjusted confidence 0.68; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "c93cde50d373c9b5",
+        "ticker": "VST",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: VST could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "7ff1946a1dc6fae2",
+        "ticker": "BE",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: BE could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "99a422e43eaed2d4",
+        "ticker": "OKLO",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: OKLO could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "948c4970cbc9bb7d",
+        "ticker": "NVDA",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: NVDA could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "theta_adjusted_confidence": 0.68,
+        "pick_score": 33,
+        "pick_score_reason": "theta-adjusted confidence 0.68; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "7cf14f4577e8ee71",
+        "ticker": "AMD",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: AMD could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "c1a3ef0747ffbeca",
+        "ticker": "AVGO",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: AVGO could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "theta_adjusted_confidence": 0.68,
+        "pick_score": 33,
+        "pick_score_reason": "theta-adjusted confidence 0.68; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "235a5878f96f6e04",
+        "ticker": "MRVL",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MRVL could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "e40b942757edd33e",
+        "ticker": "MU",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MU could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "theta_adjusted_confidence": 0.68,
+        "pick_score": 33,
+        "pick_score_reason": "theta-adjusted confidence 0.68; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "373626bc613022f1",
+        "ticker": "LITE",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: LITE could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "1bd1c2cb347275fe",
+        "ticker": "COHR",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: COHR could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "330756d57d6571fb",
+        "ticker": "BELFB",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: BELFB could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      }
+    ],
     "general_stale": false,
     "watch_items": [],
     "caveats": [
@@ -93,28 +978,568 @@
     "LLM oracle unavailable; deterministic fallback used."
   ],
   "general_news": {
-    "generated_at": "2026-11-27T14:40:05.444536+00:00",
+    "generated_at": "2026-11-30T14:40:06.086541+00:00",
     "seed_tickers": [
-      "ANET",
       "AVGO",
+      "CEG",
       "DC",
       "EQT",
       "FLUT",
-      "MNKD",
       "MU",
       "NVDA",
       "RCAT",
       "T",
       "TLX",
-      "UBER"
+      "UBER",
+      "VC"
     ],
-    "event_count": 0,
-    "theme_observation_count": 0,
-    "events": [],
-    "theme_observations": [],
+    "event_count": 15,
+    "theme_observation_count": 1,
+    "events": [
+      {
+        "ticker": "MTZ",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: MTZ could benefit from data center ai infrastructure via engineering, construction, and electrical contracting demand from data-center buildouts.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=builders_engineering; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "builders_engineering",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "ETN",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: ETN could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=power_equipment; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "POWL",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: POWL could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=power_equipment; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "CEG",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.68,
+        "summary": "Indirect beneficiary thesis: CEG could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=energy_supply; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "VST",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: VST could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=energy_supply; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "BE",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: BE could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=energy_supply; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "OKLO",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: OKLO could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=energy_supply; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "NVDA",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.68,
+        "summary": "Indirect beneficiary thesis: NVDA could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "AMD",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: AMD could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "AVGO",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.68,
+        "summary": "Indirect beneficiary thesis: AVGO could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "MRVL",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: MRVL could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "MU",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.68,
+        "summary": "Indirect beneficiary thesis: MU could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "LITE",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: LITE could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=optics_cable_connectivity; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "COHR",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: COHR could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=optics_cable_connectivity; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "BELFB",
+        "type": "sector_catalyst",
+        "event_date": "2026-11-30",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: BELFB could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=optics_cable_connectivity; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "CEG",
+        "evidence": [
+          {
+            "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+            "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      }
+    ],
+    "theme_observations": [
+      {
+        "theme_id": "data_center_ai_infrastructure",
+        "item_index": 19,
+        "matched_patterns": [
+          "data center"
+        ],
+        "trigger": {
+          "source": "finnhub_company",
+          "title": "Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them",
+          "url": "https://finnhub.io/api/news?id=d72cf1d8b992af238a661767c65d4631465d5dad2fb43bbcdf88b26f7b5c8592",
+          "published_at": "2026-11-30",
+          "tickers": [
+            "CEG"
+          ]
+        },
+        "generated_beneficiaries": [
+          {
+            "ticker": "ACM",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "PWR",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "MTZ",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "J",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "ETN",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "VRT",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "GEV",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "HUBB",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "POWL",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "CEG",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "VST",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "NRG",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "TLN",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "BE",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "OKLO",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "NVDA",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "AMD",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "AVGO",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "MRVL",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "ANET",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "MU",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "GLW",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "APH",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "LITE",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "COHR",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "BELFB",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "DLR",
+            "bucket": "data_center_reits",
+            "reason": "leased data-center capacity and colocation demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "EQIX",
+            "bucket": "data_center_reits",
+            "reason": "leased data-center capacity and colocation demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "IRM",
+            "bucket": "data_center_reits",
+            "reason": "leased data-center capacity and colocation demand",
+            "confidence": 0.6
+          }
+        ],
+        "training_label": null
+      }
+    ],
     "artifact": "/Users/antonis/Projects/bull-scouter/data/gpt_news_discovery/latest.json"
   },
-  "markdown": "# Portfolio news scan complete\n\nGenerated: 2026-11-27T15:20:06.192475+00:00\nPortfolio as of: 2026-08-12T12:24:26Z\n\nFound 0 held-position news events across 0 tickers: none.\n\n## Daily Analysis - My Stocks\n\nOutcome tracking: every 5 trading days. Judge every active pick every 5 trading days, append a new outcome snapshot, and keep the original pick_score immutable.\n\n## Daily Analysis - General\nGeneral analysis is macro-first: 0 macro headline(s), 0 macro event(s), 0 direct company event(s), 0 generated read-through candidate(s), 0 read-through theme observation(s), ThetaData status=ok.\n\n### Macro Climate\nNo current macro market-climate evidence was available in the bounded discovery artifact.\n\n### ThetaData Market Breadth\nLatest confirmed scan: 2026-08-12 status=ok scanned_tickers=0 min_total_volume=500\nBreadth: tone=mixed bullish=0 bearish=0 neutral=0 weighted_p/c=None avg_flow_v2=None held_bullish=0 held_bearish=0\n\n## Held Position Updates\n\n## Connecting Opportunities\n\n## Watch Items\n\n## Caveats\n- LLM oracle unavailable; deterministic fallback used.\n",
+  "markdown": "# Portfolio news scan complete\n\nGenerated: 2026-11-30T15:20:05.580293+00:00\nPortfolio as of: 2026-08-12T12:24:26Z\n\nFound 0 held-position news events across 0 tickers: none.\n\n## Daily Analysis - My Stocks\n\nOutcome tracking: every 5 trading days. Judge every active pick every 5 trading days, append a new outcome snapshot, and keep the original pick_score immutable.\n\n## Daily Analysis - General\nGeneral analysis is macro-first: 1 macro headline(s), 0 macro event(s), 0 direct company event(s), 15 generated read-through candidate(s), 1 read-through theme observation(s), ThetaData status=ok.\n\n### Macro Climate\nMarket price snapshot: SPY 731.73 (+0.47% last close); WTI oil 84.69 (+1.94% last close); Gold 3641.50 (+0.05% last close) 1 macro headline(s) cover rates, geopolitics, oil, gold, or broad market climate. Deterministic macro tone: mixed.\n- Price snapshot: Market price snapshot: SPY 731.73 (+0.47% last close); WTI oil 84.69 (+1.94% last close); Gold 3641.50 (+0.05% last close)\nMacro headlines:\n- Weekly market commentary - BlackRock (2026-11-23)\n\n### ThetaData Market Breadth\nLatest confirmed scan: 2026-08-12 status=ok scanned_tickers=0 min_total_volume=500\nBreadth: tone=mixed bullish=0 bearish=0 neutral=0 weighted_p/c=None avg_flow_v2=None held_bullish=0 held_bearish=0\n\n### Read-Through Themes\n- Theme data_center_ai_infrastructure: trigger=Meta and Microsoft Join Talks for AI Data Centers in Japan. Trump Has Promised a \u201cTremendous Tax\u201d on Them beneficiaries=ACM:builders_engineering, PWR:builders_engineering, MTZ:builders_engineering, J:builders_engineering, ETN:power_equipment, VRT:power_equipment, GEV:power_equipment, HUBB:power_equipment, POWL:power_equipment, CEG:energy_supply, VST:energy_supply, NRG:energy_supply\nGenerated candidates require follow-up confirmation:\n- CEG: confidence=0.68 bucket=energy_supply - incremental electricity and firm-power demand from AI data centers\n- NVDA: confidence=0.68 bucket=chips_networking - accelerator, memory, switching, and networking content for AI workloads\n- AVGO: confidence=0.68 bucket=chips_networking - accelerator, memory, switching, and networking content for AI workloads\n- MU: confidence=0.68 bucket=chips_networking - accelerator, memory, switching, and networking content for AI workloads\n- MTZ: confidence=0.6 bucket=builders_engineering - engineering, construction, and electrical contracting demand from data-center buildouts\n- ETN: confidence=0.6 bucket=power_equipment - power distribution, backup power, switchgear, and thermal-management equipment demand\n- POWL: confidence=0.6 bucket=power_equipment - power distribution, backup power, switchgear, and thermal-management equipment demand\n- VST: confidence=0.6 bucket=energy_supply - incremental electricity and firm-power demand from AI data centers\n\n## Held Position Updates\n\n## Connecting Opportunities\n\n## Watch Items\n\n## Caveats\n- LLM oracle unavailable; deterministic fallback used.\n",
   "artifacts": {
     "oracle_json": "/Users/antonis/Projects/bull-scouter/data/portfolio_news_oracle/latest.json",
     "oracle_markdown": "/Users/antonis/Projects/bull-scouter/data/portfolio_news_oracle/latest.md",
