@@ -1,9 +1,9 @@
 {
   "approved_opportunities": [],
-  "as_of": "2026-12-09T21:20:03.195598+00:00",
+  "as_of": "2026-12-10T21:20:02.798954+00:00",
   "deduplicated_count": 387,
   "execution_enabled": false,
-  "generated_at": "2026-12-09T22:10:00.240485+00:00",
+  "generated_at": "2026-12-10T22:10:00.813917+00:00",
   "items": [],
   "lane_counts": {
     "catalyst": 6,
@@ -12,17 +12,17 @@
   },
   "policy_version": "phase1g-readiness-v2.2",
   "prepublication_research": {
-    "as_of": "2026-12-09T21:20:03.195598+00:00",
-    "attempted_task_count": 87,
+    "as_of": "2026-12-10T21:20:02.798954+00:00",
+    "attempted_task_count": 86,
     "completed_task_count": 40,
     "error": null,
     "model": null,
     "policy_version": "prepublication-research-v2",
     "provider": "deterministic_web_research",
-    "requested_task_count": 87,
+    "requested_task_count": 86,
     "selected_count": 20,
     "status": "partial",
-    "unresolved_task_count": 47
+    "unresolved_task_count": 46
   },
   "research_queue": [
     {
@@ -168,7 +168,7 @@
           "text": "Reject the INTU bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -177,20 +177,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 283.0,
+          "spot_price": 284.44,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "supporting excerpt was not found on the cited page",
           "model": null,
           "provider": "deterministic_web_research",
@@ -348,7 +348,7 @@
       "research_rank": 1,
       "score": null,
       "score_components": {
-        "age_days": 0.89,
+        "age_days": 1.89,
         "company_evidence": 22.5,
         "governance_readiness": 15.0,
         "recency": 25.0,
@@ -358,7 +358,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_aa6db6526ec2437139285040",
+        "capital_source_health_id": "capital_issuance_health_e184b2b09f72634e5db6bc77",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "preregistered",
@@ -368,433 +368,29 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172522,
+        "price_event_id": 172714,
         "qualification": "watch_only",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 283.0,
+        "spot_price": 284.44,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
       },
       "ticker": "INTU",
       "title": "INTU · contrarian dislocation"
-    },
-    {
-      "analysis_packet": {
-        "automatic_analysis": {
-          "missing_gate_count": 2,
-          "missing_gates": [
-            "company_health",
-            "reviewed_payoff"
-          ],
-          "status": "needs_research"
-        },
-        "company_assessment": {
-          "catalysts": [],
-          "criteria": [
-            {
-              "criterion": "balance_sheet",
-              "rationale": "Pass requires liabilities/assets at most 75% or current ratio at least 1.2; the looser 90%/1.0 boundary is partial.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "cash_generation",
-              "rationale": "Pass requires positive annual operating cash flow less reported capital expenditure.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "demand_durability",
-              "rationale": "Pass requires positive annual revenue growth; a decline no worse than 5% is partial.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "dilution_capital_allocation",
-              "rationale": "Pass requires annual diluted-share growth at most 2%; up to 5% is partial.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "fail"
-            },
-            {
-              "criterion": "margins_efficiency",
-              "rationale": "Growth framework passes at 50% gross margin and is partial from 30%.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "profitability",
-              "rationale": "Pass requires positive annual net income without a decline greater than 20%; a larger positive-income decline is partial.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "partial"
-            }
-          ],
-          "health_counts": {
-            "coverage_count": 6,
-            "fail_count": 1,
-            "missing_count": 0,
-            "partial_count": 1,
-            "pass_count": 4
-          },
-          "health_status": "borderline",
-          "metrics": [
-            {
-              "criterion": "demand_durability",
-              "display": "85.5%",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual revenue growth",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "margins_efficiency",
-              "display": "50.4%",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual gross margin",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "margins_efficiency",
-              "display": "20.9 bps",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual gross-margin change",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "profitability",
-              "display": "108.0m",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual net income",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "partial"
-            },
-            {
-              "criterion": "profitability",
-              "display": "-25.6%",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual net-income change",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "partial"
-            },
-            {
-              "criterion": "cash_generation",
-              "display": "323.4m",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual free cash flow",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "dilution_capital_allocation",
-              "display": "7.4%",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Diluted-share change",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "fail"
-            }
-          ],
-          "payoff_review": {
-            "instruction": "An authenticated human analyst must record CELH's entry, upside, invalidation, horizon, source, and rationale before promotion.",
-            "owner": "human_analyst",
-            "required_fields": [
-              "upside_price",
-              "invalidation_price",
-              "entry_condition",
-              "invalidation_condition",
-              "horizon_days",
-              "source_ref",
-              "rationale"
-            ],
-            "status": "needs_human",
-            "workflow": "authenticated_stage2_payoff_review"
-          },
-          "scope": "Company-specific annual SEC screen plus approved catalyst evidence; this is not a substitute for reviewed payoff analysis.",
-          "status": "needs_human"
-        },
-        "company_health": {
-          "coverage_count": 6,
-          "evidence_complete": true,
-          "promotion_eligible": false,
-          "required_coverage_count": 4,
-          "status": "borderline"
-        },
-        "counter_case": {
-          "basis": [
-            "company_health:dilution_capital_allocation"
-          ],
-          "status": "complete",
-          "text": "CELH may be a correct repricing rather than a temporary dislocation because dilution capital allocation is currently fail: Pass requires annual diluted-share growth at most 2%; up to 5% is partial."
-        },
-        "framework": {
-          "complete": true,
-          "status": "preregistered"
-        },
-        "invalidation": {
-          "basis": [
-            "company_health:dilution_capital_allocation"
-          ],
-          "status": "complete",
-          "text": "Reject the CELH bull thesis within 60 days if dilution capital allocation remains fail or deteriorates in the next sourced company assessment."
-        },
-        "market_price": {
-          "as_of": "2026-12-09",
-          "status": "available"
-        },
-        "materiality": {
-          "signals": [],
-          "status": "not_required",
-          "summary": "Catalyst materiality is not required for this lane."
-        },
-        "options": {
-          "as_of": "2026-12-09",
-          "confidence": "low",
-          "expiry": "ALL",
-          "provider": "ThetaData",
-          "put_call_open_interest_ratio": null,
-          "put_call_volume_ratio": null,
-          "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 35.1,
-          "status": "unavailable",
-          "total_open_interest": null,
-          "total_volume": null
-        },
-        "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
-          "error": "source verification failed: HTTPError",
-          "model": null,
-          "provider": "deterministic_web_research",
-          "status": "partial",
-          "tasks": [
-            {
-              "escalated_from": null,
-              "evidence_required": "New sourced company evidence or an explicit human disposition.",
-              "gate": "company_health",
-              "instruction": "Review the unhealthy issuer assessment; do not promote automatically.",
-              "owner": "human_analyst",
-              "status": "needs_human"
-            },
-            {
-              "escalated_from": null,
-              "evidence_required": "A specific alternative explanation grounded in the research packet.",
-              "gate": "counter_case",
-              "instruction": "Write a company- and event-specific sourced counter-case.",
-              "owner": "research_agent",
-              "status": "completed"
-            },
-            {
-              "escalated_from": null,
-              "evidence_required": "A ticker-specific, falsifiable condition with a time or measurable outcome.",
-              "gate": "invalidation",
-              "instruction": "Define a measurable observation that would invalidate the thesis.",
-              "owner": "research_agent",
-              "status": "completed"
-            },
-            {
-              "escalated_from": null,
-              "evidence_required": "Reviewed evidence that satisfies the gate.",
-              "gate": "reviewed_payoff",
-              "instruction": "Resolve reviewed payoff.",
-              "owner": "human_analyst",
-              "status": "needs_human"
-            }
-          ]
-        },
-        "source": {
-          "atomic_event": true,
-          "blockers": [],
-          "current_synthesis": true,
-          "primary_supporting_events": 0,
-          "researched_context_sources": [],
-          "researched_primary_sources": [],
-          "status": "complete",
-          "synthesis_version": null
-        }
-      },
-      "blocker_explanations": [
-        {
-          "code": "company_health_borderline",
-          "detail": "This governance requirement is not yet satisfied.",
-          "label": "Company health borderline"
-        },
-        {
-          "code": "qualification_watch_only",
-          "detail": "The setup may be monitored but does not qualify for promotion.",
-          "label": "Watch-only qualification"
-        },
-        {
-          "code": "watchlist_admission_required",
-          "detail": "The opportunity has not been explicitly admitted to the governed watchlist.",
-          "label": "Governed watchlist admission required"
-        },
-        {
-          "code": "reviewed_payoff_missing",
-          "detail": "Upside, entry, and invalidation assumptions have not been reviewed.",
-          "label": "Payoff and invalidation not reviewed"
-        }
-      ],
-      "blockers": [
-        "company_health_borderline",
-        "qualification_watch_only",
-        "watchlist_admission_required",
-        "reviewed_payoff_missing"
-      ],
-      "counter_case": "CELH may be a correct repricing rather than a temporary dislocation because dilution capital allocation is currently fail: Pass requires annual diluted-share growth at most 2%; up to 5% is partial.",
-      "direction": "bull",
-      "entry_condition": "Not reviewed — complete the Stage 2 payoff review before promotion.",
-      "framework_status": "preregistered",
-      "health_status": "borderline",
-      "invalidation": "Reject the CELH bull thesis within 60 days if dilution capital allocation remains fail or deteriorates in the next sourced company assessment.",
-      "investment_readiness_score": null,
-      "lane": "contrarian",
-      "materiality": {
-        "signals": [],
-        "status": "not_required",
-        "summary": "Catalyst materiality is not required for this lane."
-      },
-      "missing_analysis_gate_explanations": [
-        {
-          "code": "company_health",
-          "detail": "The issuer has enough evidence to assess, but only an acceptable health result can advance.",
-          "label": "Company health blocks promotion"
-        },
-        {
-          "code": "reviewed_payoff",
-          "detail": "A human analyst must review entry, upside, invalidation, horizon, source, and rationale in Stage 2.",
-          "label": "Reviewed payoff missing"
-        }
-      ],
-      "missing_analysis_gates": [
-        "company_health",
-        "reviewed_payoff"
-      ],
-      "monitoring_label": "research validation",
-      "next_action": "Complete: company health, reviewed payoff.",
-      "promotion_audit": {
-        "atomic_event": {
-          "passed": true,
-          "required": false
-        },
-        "catalyst_review": {
-          "passed": true,
-          "required": false
-        },
-        "company_assessment": {
-          "passed": true,
-          "required": true
-        },
-        "company_evidence": {
-          "passed": true,
-          "required": true
-        },
-        "company_health": {
-          "passed": false,
-          "required": true
-        },
-        "counter_case": {
-          "passed": true,
-          "required": true
-        },
-        "current_synthesis": {
-          "passed": true,
-          "required": true
-        },
-        "framework_recommendation": {
-          "passed": true,
-          "required": true
-        },
-        "invalidation": {
-          "passed": true,
-          "required": true
-        },
-        "market_price": {
-          "passed": true,
-          "required": true
-        },
-        "materiality_classified": {
-          "passed": true,
-          "required": false
-        },
-        "options_source_evaluated": {
-          "passed": true,
-          "required": true
-        },
-        "primary_source": {
-          "passed": true,
-          "required": false
-        },
-        "reviewed_payoff": {
-          "passed": false,
-          "required": true
-        },
-        "source_quality": {
-          "passed": true,
-          "required": true
-        }
-      },
-      "rank": 2,
-      "recommendation": "review",
-      "research_priority_score": 79.14,
-      "research_rank": 2,
-      "score": null,
-      "score_components": {
-        "age_days": 6.89,
-        "company_evidence": 20.0,
-        "governance_readiness": 15.0,
-        "recency": 25.0,
-        "source_evidence": 19.14,
-        "total": 79.14
-      },
-      "stage": "research_queue",
-      "statuses": {
-        "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_b56cef1e34666ddc781ccd78",
-        "catalyst": "not_required",
-        "catalyst_observation_id": null,
-        "framework": "preregistered",
-        "investment_candidate_id": "investment_candidate_93d7c192acc71306cd20c01b",
-        "investment_grade": "C",
-        "investment_grade_id": "investment_grade_3a797af9600956394bf64adb",
-        "investment_proposal_id": null,
-        "issuer_fundamentals": "borderline",
-        "market_price": "available",
-        "market_price_as_of": "2026-12-09",
-        "membership_id": null,
-        "payoff": "missing",
-        "payoff_assumption_id": null,
-        "price_event_id": 172473,
-        "qualification": "watch_only",
-        "recommendation": "none"
-      },
-      "theta": {
-        "as_of": "2026-12-09",
-        "confidence": "low",
-        "expiry": "ALL",
-        "provider": "ThetaData",
-        "put_call_open_interest_ratio": null,
-        "put_call_volume_ratio": null,
-        "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 35.1,
-        "status": "unavailable",
-        "total_open_interest": null,
-        "total_volume": null
-      },
-      "ticker": "CELH",
-      "title": "CELH · contrarian dislocation"
     },
     {
       "analysis_packet": {
@@ -939,7 +535,7 @@
           "text": "Reject the AMKR bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -948,21 +544,21 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 31.57,
+          "spot_price": 32.03,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
-          "error": "supporting excerpt was not found on the cited page",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
+          "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
           "status": "partial",
@@ -1119,10 +715,10 @@
           "required": true
         }
       },
-      "rank": 3,
+      "rank": 2,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 3,
+      "research_rank": 2,
       "score": null,
       "score_components": {
         "age_days": 0.89,
@@ -1135,7 +731,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_697f5894c34dc15f74976f4c",
+        "capital_source_health_id": "capital_issuance_health_5c4c75b38c49d02d342b2b5f",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -1145,23 +741,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172438,
+        "price_event_id": 172637,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 31.57,
+        "spot_price": 32.03,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -1312,7 +908,7 @@
           "text": "Reject the APTV bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -1321,21 +917,21 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 36.36,
+          "spot_price": 36.8,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
-          "error": "supporting excerpt was not found on the cited page",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
+          "error": null,
           "model": null,
           "provider": "deterministic_web_research",
           "status": "partial",
@@ -1371,7 +967,16 @@
           "blockers": [],
           "current_synthesis": true,
           "primary_supporting_events": 0,
-          "researched_context_sources": [],
+          "researched_context_sources": [
+            {
+              "published_at": "2025-11-07",
+              "publisher": "Yahoo Finance",
+              "source_type": "secondary",
+              "supporting_excerpt": "Investors interested in stocks from the Automotive - Original Equipment sector have probably already heard of Aptiv PLC (APTV) and Modine (MOD). But which of",
+              "title": "APTV or MOD: Which Is the Better Value Stock Right Now?",
+              "url": "https://finance.yahoo.com/news/aptv-mod-better-value-stock-164004183.html"
+            }
+          ],
           "researched_primary_sources": [],
           "status": "complete",
           "synthesis_version": null
@@ -1492,10 +1097,10 @@
           "required": true
         }
       },
-      "rank": 4,
+      "rank": 3,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 4,
+      "research_rank": 3,
       "score": null,
       "score_components": {
         "age_days": 0.89,
@@ -1508,7 +1113,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_947a7cbfcb2867ce66d79367",
+        "capital_source_health_id": "capital_issuance_health_c7d7f4139c14c434b05bc0e9",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -1518,23 +1123,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172459,
+        "price_event_id": 172658,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 36.36,
+        "spot_price": 36.8,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -1685,7 +1290,7 @@
           "text": "Reject the DY bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -1694,20 +1299,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 172.89,
+          "spot_price": 178.0,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -1874,13 +1479,13 @@
           "required": true
         }
       },
-      "rank": 5,
+      "rank": 4,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 5,
+      "research_rank": 4,
       "score": null,
       "score_components": {
-        "age_days": 0.89,
+        "age_days": 1.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 25.0,
@@ -1890,7 +1495,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_022360c1e05fd7f127fcc260",
+        "capital_source_health_id": "capital_issuance_health_c82f7f4e2c8cecb9a599cdfd",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -1900,23 +1505,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172480,
+        "price_event_id": 172672,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 172.89,
+        "spot_price": 178.0,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -2067,7 +1672,7 @@
           "text": "Reject the FLEX bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -2082,7 +1687,7 @@
           "status": "unavailable"
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -2249,13 +1854,13 @@
           "required": true
         }
       },
-      "rank": 6,
+      "rank": 5,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 6,
+      "research_rank": 5,
       "score": null,
       "score_components": {
-        "age_days": 0.89,
+        "age_days": 1.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 25.0,
@@ -2265,7 +1870,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_e2d5a418d7771a83d82f1677",
+        "capital_source_health_id": "capital_issuance_health_9a7d5fc8fc08afbc25140dd2",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -2275,11 +1880,11 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172487,
+        "price_event_id": 172679,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
@@ -2435,7 +2040,7 @@
           "text": "Reject the FSLR bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -2444,20 +2049,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 145.04,
+          "spot_price": 146.32,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -2615,10 +2220,10 @@
           "required": true
         }
       },
-      "rank": 7,
+      "rank": 6,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 7,
+      "research_rank": 6,
       "score": null,
       "score_components": {
         "age_days": 0.89,
@@ -2631,7 +2236,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_cb1b558c23e0f01c309fe38e",
+        "capital_source_health_id": "capital_issuance_health_a48972871a61e06632334157",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -2641,23 +2246,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172494,
+        "price_event_id": 172686,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 145.04,
+        "spot_price": 146.32,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -2808,7 +2413,7 @@
           "text": "Reject the IESC bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -2817,20 +2422,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-05",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 193.52,
+          "spot_price": 188.18,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -2988,10 +2593,10 @@
           "required": true
         }
       },
-      "rank": 8,
+      "rank": 7,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 8,
+      "research_rank": 7,
       "score": null,
       "score_components": {
         "age_days": 0.89,
@@ -3004,7 +2609,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_9d6a77db456a80a777c2e575",
+        "capital_source_health_id": "capital_issuance_health_bd51f0f242f64340b08aae41",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -3014,29 +2619,411 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172515,
+        "price_event_id": 172707,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-05",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 193.52,
+        "spot_price": 188.18,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
       },
       "ticker": "IESC",
       "title": "IESC · contrarian dislocation"
+    },
+    {
+      "analysis_packet": {
+        "automatic_analysis": {
+          "missing_gate_count": 1,
+          "missing_gates": [
+            "reviewed_payoff"
+          ],
+          "status": "needs_research"
+        },
+        "company_assessment": {
+          "catalysts": [],
+          "criteria": [
+            {
+              "criterion": "balance_sheet",
+              "rationale": "Pass requires liabilities/assets at most 75% or current ratio at least 1.2; the looser 90%/1.0 boundary is partial.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "cash_generation",
+              "rationale": "Pass requires positive annual operating cash flow less reported capital expenditure.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "demand_durability",
+              "rationale": "Pass requires positive annual revenue growth; a decline no worse than 5% is partial.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "dilution_capital_allocation",
+              "rationale": "Pass requires annual diluted-share growth at most 2%; up to 5% is partial.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "margins_efficiency",
+              "rationale": "No current source-attributed observation is available.",
+              "source_ref": null,
+              "status": "missing"
+            },
+            {
+              "criterion": "profitability",
+              "rationale": "Pass requires positive annual net income without a decline greater than 20%; a larger positive-income decline is partial.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            }
+          ],
+          "health_counts": {
+            "coverage_count": 5,
+            "fail_count": 0,
+            "missing_count": 1,
+            "partial_count": 0,
+            "pass_count": 5
+          },
+          "health_status": "acceptable",
+          "metrics": [
+            {
+              "criterion": "demand_durability",
+              "display": "17.7%",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Annual revenue growth",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "profitability",
+              "display": "309.7m",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Annual net income",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "profitability",
+              "display": "14.3%",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Annual net-income change",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "cash_generation",
+              "display": "362.7m",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Annual free cash flow",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "dilution_capital_allocation",
+              "display": "-0.6%",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Diluted-share change",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            }
+          ],
+          "payoff_review": {
+            "instruction": "An authenticated human analyst must record STRL's entry, upside, invalidation, horizon, source, and rationale before promotion.",
+            "owner": "human_analyst",
+            "required_fields": [
+              "upside_price",
+              "invalidation_price",
+              "entry_condition",
+              "invalidation_condition",
+              "horizon_days",
+              "source_ref",
+              "rationale"
+            ],
+            "status": "needs_human",
+            "workflow": "authenticated_stage2_payoff_review"
+          },
+          "scope": "Company-specific annual SEC screen plus approved catalyst evidence; this is not a substitute for reviewed payoff analysis.",
+          "status": "needs_human"
+        },
+        "company_health": {
+          "coverage_count": 5,
+          "evidence_complete": true,
+          "promotion_eligible": true,
+          "required_coverage_count": 4,
+          "status": "acceptable"
+        },
+        "counter_case": {
+          "basis": [
+            "company_health:margins_efficiency"
+          ],
+          "status": "complete",
+          "text": "STRL may be a correct repricing rather than a temporary dislocation because margins efficiency is currently missing: No current source-attributed observation is available."
+        },
+        "framework": {
+          "complete": true,
+          "status": "proposal_pending"
+        },
+        "invalidation": {
+          "basis": [
+            "company_health:margins_efficiency"
+          ],
+          "status": "complete",
+          "text": "Reject the STRL bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
+        },
+        "market_price": {
+          "as_of": "2026-12-10",
+          "status": "available"
+        },
+        "materiality": {
+          "signals": [],
+          "status": "not_required",
+          "summary": "Catalyst materiality is not required for this lane."
+        },
+        "options": {
+          "as_of": "2026-12-10",
+          "confidence": "low",
+          "expiry": "ALL",
+          "provider": "ThetaData",
+          "put_call_open_interest_ratio": null,
+          "put_call_volume_ratio": null,
+          "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
+          "spot_price": 298.91,
+          "status": "unavailable",
+          "total_open_interest": null,
+          "total_volume": null
+        },
+        "prepublication_research": {
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
+          "error": null,
+          "model": null,
+          "provider": "deterministic_web_research",
+          "status": "partial",
+          "tasks": [
+            {
+              "escalated_from": null,
+              "evidence_required": "A specific alternative explanation grounded in the research packet.",
+              "gate": "counter_case",
+              "instruction": "Write a company- and event-specific sourced counter-case.",
+              "owner": "research_agent",
+              "status": "completed"
+            },
+            {
+              "escalated_from": null,
+              "evidence_required": "A ticker-specific, falsifiable condition with a time or measurable outcome.",
+              "gate": "invalidation",
+              "instruction": "Define a measurable observation that would invalidate the thesis.",
+              "owner": "research_agent",
+              "status": "completed"
+            },
+            {
+              "escalated_from": null,
+              "evidence_required": "Reviewed evidence that satisfies the gate.",
+              "gate": "reviewed_payoff",
+              "instruction": "Resolve reviewed payoff.",
+              "owner": "human_analyst",
+              "status": "needs_human"
+            }
+          ]
+        },
+        "source": {
+          "atomic_event": true,
+          "blockers": [],
+          "current_synthesis": true,
+          "primary_supporting_events": 0,
+          "researched_context_sources": [
+            {
+              "published_at": "2026-12-08",
+              "publisher": "quiverquant",
+              "source_type": "secondary",
+              "supporting_excerpt": "We just received data on a new analyst forecast for $STRL. Brian Brophy from Stifel set a price target of 481.0 for STRL. To track",
+              "title": "New Analyst Forecast: $STRL Given $481 Price Target",
+              "url": "https://www.quiverquant.com/news/New+Analyst+Forecast%3A+%24STRL+Given+%24481+Price+Target"
+            }
+          ],
+          "researched_primary_sources": [],
+          "status": "complete",
+          "synthesis_version": null
+        }
+      },
+      "blocker_explanations": [
+        {
+          "code": "framework_proposal_pending",
+          "detail": "A proposed company framework is waiting for human review.",
+          "label": "Framework review pending"
+        },
+        {
+          "code": "qualification_enrichment_pending",
+          "detail": "Qualification is waiting for missing company or source evidence.",
+          "label": "More evidence required"
+        },
+        {
+          "code": "watchlist_admission_required",
+          "detail": "The opportunity has not been explicitly admitted to the governed watchlist.",
+          "label": "Governed watchlist admission required"
+        },
+        {
+          "code": "reviewed_payoff_missing",
+          "detail": "Upside, entry, and invalidation assumptions have not been reviewed.",
+          "label": "Payoff and invalidation not reviewed"
+        }
+      ],
+      "blockers": [
+        "framework_proposal_pending",
+        "qualification_enrichment_pending",
+        "watchlist_admission_required",
+        "reviewed_payoff_missing"
+      ],
+      "counter_case": "STRL may be a correct repricing rather than a temporary dislocation because margins efficiency is currently missing: No current source-attributed observation is available.",
+      "direction": "bull",
+      "entry_condition": "Not reviewed — complete the Stage 2 payoff review before promotion.",
+      "framework_status": "proposal_pending",
+      "health_status": "acceptable",
+      "invalidation": "Reject the STRL bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment.",
+      "investment_readiness_score": null,
+      "lane": "contrarian",
+      "materiality": {
+        "signals": [],
+        "status": "not_required",
+        "summary": "Catalyst materiality is not required for this lane."
+      },
+      "missing_analysis_gate_explanations": [
+        {
+          "code": "reviewed_payoff",
+          "detail": "A human analyst must review entry, upside, invalidation, horizon, source, and rationale in Stage 2.",
+          "label": "Reviewed payoff missing"
+        }
+      ],
+      "missing_analysis_gates": [
+        "reviewed_payoff"
+      ],
+      "monitoring_label": "research validation",
+      "next_action": "Complete: reviewed payoff.",
+      "promotion_audit": {
+        "atomic_event": {
+          "passed": true,
+          "required": false
+        },
+        "catalyst_review": {
+          "passed": true,
+          "required": false
+        },
+        "company_assessment": {
+          "passed": true,
+          "required": true
+        },
+        "company_evidence": {
+          "passed": true,
+          "required": true
+        },
+        "company_health": {
+          "passed": true,
+          "required": true
+        },
+        "counter_case": {
+          "passed": true,
+          "required": true
+        },
+        "current_synthesis": {
+          "passed": true,
+          "required": true
+        },
+        "framework_recommendation": {
+          "passed": true,
+          "required": true
+        },
+        "invalidation": {
+          "passed": true,
+          "required": true
+        },
+        "market_price": {
+          "passed": true,
+          "required": true
+        },
+        "materiality_classified": {
+          "passed": true,
+          "required": false
+        },
+        "options_source_evaluated": {
+          "passed": true,
+          "required": true
+        },
+        "primary_source": {
+          "passed": true,
+          "required": false
+        },
+        "reviewed_payoff": {
+          "passed": false,
+          "required": true
+        },
+        "source_quality": {
+          "passed": true,
+          "required": true
+        }
+      },
+      "rank": 8,
+      "recommendation": "review",
+      "research_priority_score": 72.5,
+      "research_rank": 8,
+      "score": null,
+      "score_components": {
+        "age_days": 1.89,
+        "company_evidence": 22.5,
+        "governance_readiness": 5.0,
+        "recency": 25.0,
+        "source_evidence": 20.0,
+        "total": 72.5
+      },
+      "stage": "research_queue",
+      "statuses": {
+        "capital_issuance": "healthy",
+        "capital_source_health_id": "capital_issuance_health_2c33c74fda631f4943e74e63",
+        "catalyst": "not_required",
+        "catalyst_observation_id": null,
+        "framework": "proposal_pending",
+        "investment_candidate_id": null,
+        "investment_grade": "not_graded",
+        "investment_grade_id": null,
+        "investment_proposal_id": null,
+        "issuer_fundamentals": "acceptable",
+        "market_price": "available",
+        "market_price_as_of": "2026-12-10",
+        "membership_id": null,
+        "payoff": "missing",
+        "payoff_assumption_id": null,
+        "price_event_id": 172763,
+        "qualification": "enrichment_pending",
+        "recommendation": "none"
+      },
+      "theta": {
+        "as_of": "2026-12-10",
+        "confidence": "low",
+        "expiry": "ALL",
+        "provider": "ThetaData",
+        "put_call_open_interest_ratio": null,
+        "put_call_volume_ratio": null,
+        "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
+        "spot_price": 298.91,
+        "status": "unavailable",
+        "total_open_interest": null,
+        "total_volume": null
+      },
+      "ticker": "STRL",
+      "title": "STRL · contrarian dislocation"
     },
     {
       "analysis_packet": {
@@ -3184,7 +3171,7 @@
           "text": "Reject the GE bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -3200,7 +3187,7 @@
           "status": "unavailable"
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -3422,7 +3409,7 @@
       "research_rank": 9,
       "score": null,
       "score_components": {
-        "age_days": 91.89,
+        "age_days": 92.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -3432,7 +3419,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_6033a9e823a6bb24e287fd18",
+        "capital_source_health_id": "capital_issuance_health_c3ef59b718f34bb36649e398",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -3442,11 +3429,11 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172508,
+        "price_event_id": 172700,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
@@ -3604,7 +3591,7 @@
           "text": "Reject the NVT bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -3614,20 +3601,20 @@
           "summary": "The catalyst discloses a quantitative commercial commitment."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 109.35,
+          "spot_price": 113.9,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -3835,7 +3822,7 @@
       "research_rank": 10,
       "score": null,
       "score_components": {
-        "age_days": 106.89,
+        "age_days": 107.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -3845,7 +3832,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_a478fd8253c76f65ae1f2d32",
+        "capital_source_health_id": "capital_issuance_health_02bff5e4042b9f309bf40d23",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -3855,23 +3842,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172557,
+        "price_event_id": 172749,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 109.35,
+        "spot_price": 113.9,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -4027,7 +4014,7 @@
           "text": "Reject the T bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -4037,20 +4024,20 @@
           "summary": "The available evidence does not establish commercial materiality."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 22.89,
+          "spot_price": 22.33,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -4302,7 +4289,7 @@
       "research_rank": 11,
       "score": null,
       "score_components": {
-        "age_days": 104.89,
+        "age_days": 105.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -4312,7 +4299,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_feb5c329b998903533be7f9e",
+        "capital_source_health_id": "capital_issuance_health_4ab5b45d8f5d32a01a2aeed7",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -4322,23 +4309,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172571,
+        "price_event_id": 172770,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 22.89,
+        "spot_price": 22.33,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -4494,7 +4481,7 @@
           "text": "Reject the APP bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -4504,20 +4491,20 @@
           "summary": "The available evidence does not establish commercial materiality."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 433.38,
+          "spot_price": 437.0,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -4769,7 +4756,7 @@
       "research_rank": 12,
       "score": null,
       "score_components": {
-        "age_days": 118.89,
+        "age_days": 119.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -4779,7 +4766,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_ff58701d3ffec618d0621524",
+        "capital_source_health_id": "capital_issuance_health_cda425247e52fecd9d5d17c0",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -4789,23 +4776,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172452,
+        "price_event_id": 172651,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 433.38,
+        "spot_price": 437.0,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -4959,7 +4946,7 @@
           "text": "Reject the FTV bull thesis within 60 days if balance sheet remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -4975,7 +4962,7 @@
           "status": "unavailable"
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "supporting excerpt was not found on the cited page",
           "model": null,
           "provider": "deterministic_web_research",
@@ -5188,7 +5175,7 @@
       "research_rank": 13,
       "score": null,
       "score_components": {
-        "age_days": 167.89,
+        "age_days": 168.89,
         "company_evidence": 20.0,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -5198,7 +5185,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_287c1a960b16988741fe4679",
+        "capital_source_health_id": "capital_issuance_health_e037436f77ceabeb18aad0ce",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -5208,11 +5195,11 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172501,
+        "price_event_id": 172693,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
@@ -5373,7 +5360,7 @@
           "text": "Reject the NDAQ bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -5383,21 +5370,21 @@
           "summary": "The available evidence does not establish commercial materiality."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 116.02,
+          "spot_price": 115.96,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
-          "error": "supporting excerpt was not found on the cited page",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
+          "error": null,
           "model": null,
           "provider": "deterministic_web_research",
           "status": "partial",
@@ -5648,7 +5635,7 @@
       "research_rank": 14,
       "score": null,
       "score_components": {
-        "age_days": 119.89,
+        "age_days": 120.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -5658,7 +5645,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_e49f1ccd2bdcfc1a78113eb6",
+        "capital_source_health_id": "capital_issuance_health_418f2a2ee84158b09e0b2605",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -5668,23 +5655,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172550,
+        "price_event_id": 172742,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 116.02,
+        "spot_price": 115.96,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -5835,7 +5822,7 @@
           "text": "Reject the KLAC bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -5844,20 +5831,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 139.71,
+          "spot_price": 143.6,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -6039,7 +6026,7 @@
       "research_rank": 15,
       "score": null,
       "score_components": {
-        "age_days": 151.89,
+        "age_days": 152.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -6049,7 +6036,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_b3bbd9315be39e3e28b10429",
+        "capital_source_health_id": "capital_issuance_health_c7ee165a586d867c0f54b234",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -6059,23 +6046,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172529,
+        "price_event_id": 172721,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 139.71,
+        "spot_price": 143.6,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -6226,7 +6213,7 @@
           "text": "Reject the AMAT bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -6235,20 +6222,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 316.38,
+          "spot_price": 325.98,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -6430,7 +6417,7 @@
       "research_rank": 16,
       "score": null,
       "score_components": {
-        "age_days": 151.89,
+        "age_days": 152.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -6440,7 +6427,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_58930de12bacd15144e488e7",
+        "capital_source_health_id": "capital_issuance_health_dbf235cc39571104ed1609d3",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -6450,23 +6437,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172431,
+        "price_event_id": 172630,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 316.38,
+        "spot_price": 325.98,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -6610,7 +6597,7 @@
           "text": "Reject the LRCX bull thesis within 60 days if cash generation remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -6619,20 +6606,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 188.97,
+          "spot_price": 191.72,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "supporting excerpt was not found on the cited page",
           "model": null,
           "provider": "deterministic_web_research",
@@ -6821,7 +6808,7 @@
       "research_rank": 17,
       "score": null,
       "score_components": {
-        "age_days": 151.89,
+        "age_days": 152.89,
         "company_evidence": 20.0,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -6831,7 +6818,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_4858c7298200265cbc63874e",
+        "capital_source_health_id": "capital_issuance_health_d3a7392e600832eff2deed0a",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -6841,23 +6828,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172536,
+        "price_event_id": 172728,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 188.97,
+        "spot_price": 191.72,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -7009,7 +6996,7 @@
           "text": "Reject the MU bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -7018,20 +7005,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 665.15,
+          "spot_price": 739.08,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -7220,7 +7207,7 @@
       "research_rank": 18,
       "score": null,
       "score_components": {
-        "age_days": 92.89,
+        "age_days": 93.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -7230,7 +7217,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_195f5553e6f4a38a387e616b",
+        "capital_source_health_id": "capital_issuance_health_bf760613ac7f5c9d7e96b7a5",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -7240,23 +7227,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172543,
+        "price_event_id": 172735,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 665.15,
+        "spot_price": 739.08,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -7407,7 +7394,7 @@
           "text": "Reject the CEG bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -7416,20 +7403,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 240.12,
+          "spot_price": 242.32,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -7611,7 +7598,7 @@
       "research_rank": 19,
       "score": null,
       "score_components": {
-        "age_days": 158.89,
+        "age_days": 159.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -7621,7 +7608,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_c0d7f86d9b43b05582a0e3a2",
+        "capital_source_health_id": "capital_issuance_health_55795e634a9231f3b33136d7",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -7631,23 +7618,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172466,
+        "price_event_id": 172665,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 240.12,
+        "spot_price": 242.32,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -7799,7 +7786,7 @@
           "text": "Reject the AMZN bull thesis within 60 days if balance sheet remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -7808,20 +7795,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-05",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 254.52,
+          "spot_price": 257.55,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -8002,7 +7989,7 @@
       "research_rank": 20,
       "score": null,
       "score_components": {
-        "age_days": 123.89,
+        "age_days": 124.89,
         "company_evidence": 20.0,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -8012,7 +7999,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_fb6648058e412dcacf3f53f0",
+        "capital_source_health_id": "capital_issuance_health_5c257ea3ede1de998a7fbeef",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -8022,23 +8009,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172445,
+        "price_event_id": 172644,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-05",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 254.52,
+        "spot_price": 257.55,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -8193,7 +8180,7 @@
           "text": "Reject the INTU bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -8202,20 +8189,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 283.0,
+          "spot_price": 284.44,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "supporting excerpt was not found on the cited page",
           "model": null,
           "provider": "deterministic_web_research",
@@ -8373,7 +8360,7 @@
       "research_rank": 1,
       "score": null,
       "score_components": {
-        "age_days": 0.89,
+        "age_days": 1.89,
         "company_evidence": 22.5,
         "governance_readiness": 15.0,
         "recency": 25.0,
@@ -8383,7 +8370,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_aa6db6526ec2437139285040",
+        "capital_source_health_id": "capital_issuance_health_e184b2b09f72634e5db6bc77",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "preregistered",
@@ -8393,433 +8380,29 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172522,
+        "price_event_id": 172714,
         "qualification": "watch_only",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 283.0,
+        "spot_price": 284.44,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
       },
       "ticker": "INTU",
       "title": "INTU · contrarian dislocation"
-    },
-    {
-      "analysis_packet": {
-        "automatic_analysis": {
-          "missing_gate_count": 2,
-          "missing_gates": [
-            "company_health",
-            "reviewed_payoff"
-          ],
-          "status": "needs_research"
-        },
-        "company_assessment": {
-          "catalysts": [],
-          "criteria": [
-            {
-              "criterion": "balance_sheet",
-              "rationale": "Pass requires liabilities/assets at most 75% or current ratio at least 1.2; the looser 90%/1.0 boundary is partial.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "cash_generation",
-              "rationale": "Pass requires positive annual operating cash flow less reported capital expenditure.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "demand_durability",
-              "rationale": "Pass requires positive annual revenue growth; a decline no worse than 5% is partial.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "dilution_capital_allocation",
-              "rationale": "Pass requires annual diluted-share growth at most 2%; up to 5% is partial.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "fail"
-            },
-            {
-              "criterion": "margins_efficiency",
-              "rationale": "Growth framework passes at 50% gross margin and is partial from 30%.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "profitability",
-              "rationale": "Pass requires positive annual net income without a decline greater than 20%; a larger positive-income decline is partial.",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "partial"
-            }
-          ],
-          "health_counts": {
-            "coverage_count": 6,
-            "fail_count": 1,
-            "missing_count": 0,
-            "partial_count": 1,
-            "pass_count": 4
-          },
-          "health_status": "borderline",
-          "metrics": [
-            {
-              "criterion": "demand_durability",
-              "display": "85.5%",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual revenue growth",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "margins_efficiency",
-              "display": "50.4%",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual gross margin",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "margins_efficiency",
-              "display": "20.9 bps",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual gross-margin change",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "profitability",
-              "display": "108.0m",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual net income",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "partial"
-            },
-            {
-              "criterion": "profitability",
-              "display": "-25.6%",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual net-income change",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "partial"
-            },
-            {
-              "criterion": "cash_generation",
-              "display": "323.4m",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Annual free cash flow",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "pass"
-            },
-            {
-              "criterion": "dilution_capital_allocation",
-              "display": "7.4%",
-              "effective_at": "2025-12-31T00:00:00+00:00",
-              "label": "Diluted-share change",
-              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json",
-              "status": "fail"
-            }
-          ],
-          "payoff_review": {
-            "instruction": "An authenticated human analyst must record CELH's entry, upside, invalidation, horizon, source, and rationale before promotion.",
-            "owner": "human_analyst",
-            "required_fields": [
-              "upside_price",
-              "invalidation_price",
-              "entry_condition",
-              "invalidation_condition",
-              "horizon_days",
-              "source_ref",
-              "rationale"
-            ],
-            "status": "needs_human",
-            "workflow": "authenticated_stage2_payoff_review"
-          },
-          "scope": "Company-specific annual SEC screen plus approved catalyst evidence; this is not a substitute for reviewed payoff analysis.",
-          "status": "needs_human"
-        },
-        "company_health": {
-          "coverage_count": 6,
-          "evidence_complete": true,
-          "promotion_eligible": false,
-          "required_coverage_count": 4,
-          "status": "borderline"
-        },
-        "counter_case": {
-          "basis": [
-            "company_health:dilution_capital_allocation"
-          ],
-          "status": "complete",
-          "text": "CELH may be a correct repricing rather than a temporary dislocation because dilution capital allocation is currently fail: Pass requires annual diluted-share growth at most 2%; up to 5% is partial."
-        },
-        "framework": {
-          "complete": true,
-          "status": "preregistered"
-        },
-        "invalidation": {
-          "basis": [
-            "company_health:dilution_capital_allocation"
-          ],
-          "status": "complete",
-          "text": "Reject the CELH bull thesis within 60 days if dilution capital allocation remains fail or deteriorates in the next sourced company assessment."
-        },
-        "market_price": {
-          "as_of": "2026-12-09",
-          "status": "available"
-        },
-        "materiality": {
-          "signals": [],
-          "status": "not_required",
-          "summary": "Catalyst materiality is not required for this lane."
-        },
-        "options": {
-          "as_of": "2026-12-09",
-          "confidence": "low",
-          "expiry": "ALL",
-          "provider": "ThetaData",
-          "put_call_open_interest_ratio": null,
-          "put_call_volume_ratio": null,
-          "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 35.1,
-          "status": "unavailable",
-          "total_open_interest": null,
-          "total_volume": null
-        },
-        "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
-          "error": "source verification failed: HTTPError",
-          "model": null,
-          "provider": "deterministic_web_research",
-          "status": "partial",
-          "tasks": [
-            {
-              "escalated_from": null,
-              "evidence_required": "New sourced company evidence or an explicit human disposition.",
-              "gate": "company_health",
-              "instruction": "Review the unhealthy issuer assessment; do not promote automatically.",
-              "owner": "human_analyst",
-              "status": "needs_human"
-            },
-            {
-              "escalated_from": null,
-              "evidence_required": "A specific alternative explanation grounded in the research packet.",
-              "gate": "counter_case",
-              "instruction": "Write a company- and event-specific sourced counter-case.",
-              "owner": "research_agent",
-              "status": "completed"
-            },
-            {
-              "escalated_from": null,
-              "evidence_required": "A ticker-specific, falsifiable condition with a time or measurable outcome.",
-              "gate": "invalidation",
-              "instruction": "Define a measurable observation that would invalidate the thesis.",
-              "owner": "research_agent",
-              "status": "completed"
-            },
-            {
-              "escalated_from": null,
-              "evidence_required": "Reviewed evidence that satisfies the gate.",
-              "gate": "reviewed_payoff",
-              "instruction": "Resolve reviewed payoff.",
-              "owner": "human_analyst",
-              "status": "needs_human"
-            }
-          ]
-        },
-        "source": {
-          "atomic_event": true,
-          "blockers": [],
-          "current_synthesis": true,
-          "primary_supporting_events": 0,
-          "researched_context_sources": [],
-          "researched_primary_sources": [],
-          "status": "complete",
-          "synthesis_version": null
-        }
-      },
-      "blocker_explanations": [
-        {
-          "code": "company_health_borderline",
-          "detail": "This governance requirement is not yet satisfied.",
-          "label": "Company health borderline"
-        },
-        {
-          "code": "qualification_watch_only",
-          "detail": "The setup may be monitored but does not qualify for promotion.",
-          "label": "Watch-only qualification"
-        },
-        {
-          "code": "watchlist_admission_required",
-          "detail": "The opportunity has not been explicitly admitted to the governed watchlist.",
-          "label": "Governed watchlist admission required"
-        },
-        {
-          "code": "reviewed_payoff_missing",
-          "detail": "Upside, entry, and invalidation assumptions have not been reviewed.",
-          "label": "Payoff and invalidation not reviewed"
-        }
-      ],
-      "blockers": [
-        "company_health_borderline",
-        "qualification_watch_only",
-        "watchlist_admission_required",
-        "reviewed_payoff_missing"
-      ],
-      "counter_case": "CELH may be a correct repricing rather than a temporary dislocation because dilution capital allocation is currently fail: Pass requires annual diluted-share growth at most 2%; up to 5% is partial.",
-      "direction": "bull",
-      "entry_condition": "Not reviewed — complete the Stage 2 payoff review before promotion.",
-      "framework_status": "preregistered",
-      "health_status": "borderline",
-      "invalidation": "Reject the CELH bull thesis within 60 days if dilution capital allocation remains fail or deteriorates in the next sourced company assessment.",
-      "investment_readiness_score": null,
-      "lane": "contrarian",
-      "materiality": {
-        "signals": [],
-        "status": "not_required",
-        "summary": "Catalyst materiality is not required for this lane."
-      },
-      "missing_analysis_gate_explanations": [
-        {
-          "code": "company_health",
-          "detail": "The issuer has enough evidence to assess, but only an acceptable health result can advance.",
-          "label": "Company health blocks promotion"
-        },
-        {
-          "code": "reviewed_payoff",
-          "detail": "A human analyst must review entry, upside, invalidation, horizon, source, and rationale in Stage 2.",
-          "label": "Reviewed payoff missing"
-        }
-      ],
-      "missing_analysis_gates": [
-        "company_health",
-        "reviewed_payoff"
-      ],
-      "monitoring_label": "research validation",
-      "next_action": "Complete: company health, reviewed payoff.",
-      "promotion_audit": {
-        "atomic_event": {
-          "passed": true,
-          "required": false
-        },
-        "catalyst_review": {
-          "passed": true,
-          "required": false
-        },
-        "company_assessment": {
-          "passed": true,
-          "required": true
-        },
-        "company_evidence": {
-          "passed": true,
-          "required": true
-        },
-        "company_health": {
-          "passed": false,
-          "required": true
-        },
-        "counter_case": {
-          "passed": true,
-          "required": true
-        },
-        "current_synthesis": {
-          "passed": true,
-          "required": true
-        },
-        "framework_recommendation": {
-          "passed": true,
-          "required": true
-        },
-        "invalidation": {
-          "passed": true,
-          "required": true
-        },
-        "market_price": {
-          "passed": true,
-          "required": true
-        },
-        "materiality_classified": {
-          "passed": true,
-          "required": false
-        },
-        "options_source_evaluated": {
-          "passed": true,
-          "required": true
-        },
-        "primary_source": {
-          "passed": true,
-          "required": false
-        },
-        "reviewed_payoff": {
-          "passed": false,
-          "required": true
-        },
-        "source_quality": {
-          "passed": true,
-          "required": true
-        }
-      },
-      "rank": 2,
-      "recommendation": "review",
-      "research_priority_score": 79.14,
-      "research_rank": 2,
-      "score": null,
-      "score_components": {
-        "age_days": 6.89,
-        "company_evidence": 20.0,
-        "governance_readiness": 15.0,
-        "recency": 25.0,
-        "source_evidence": 19.14,
-        "total": 79.14
-      },
-      "stage": "research_queue",
-      "statuses": {
-        "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_b56cef1e34666ddc781ccd78",
-        "catalyst": "not_required",
-        "catalyst_observation_id": null,
-        "framework": "preregistered",
-        "investment_candidate_id": "investment_candidate_93d7c192acc71306cd20c01b",
-        "investment_grade": "C",
-        "investment_grade_id": "investment_grade_3a797af9600956394bf64adb",
-        "investment_proposal_id": null,
-        "issuer_fundamentals": "borderline",
-        "market_price": "available",
-        "market_price_as_of": "2026-12-09",
-        "membership_id": null,
-        "payoff": "missing",
-        "payoff_assumption_id": null,
-        "price_event_id": 172473,
-        "qualification": "watch_only",
-        "recommendation": "none"
-      },
-      "theta": {
-        "as_of": "2026-12-09",
-        "confidence": "low",
-        "expiry": "ALL",
-        "provider": "ThetaData",
-        "put_call_open_interest_ratio": null,
-        "put_call_volume_ratio": null,
-        "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 35.1,
-        "status": "unavailable",
-        "total_open_interest": null,
-        "total_volume": null
-      },
-      "ticker": "CELH",
-      "title": "CELH · contrarian dislocation"
     },
     {
       "analysis_packet": {
@@ -8964,7 +8547,7 @@
           "text": "Reject the AMKR bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -8973,21 +8556,21 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 31.57,
+          "spot_price": 32.03,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
-          "error": "supporting excerpt was not found on the cited page",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
+          "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
           "status": "partial",
@@ -9144,10 +8727,10 @@
           "required": true
         }
       },
-      "rank": 3,
+      "rank": 2,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 3,
+      "research_rank": 2,
       "score": null,
       "score_components": {
         "age_days": 0.89,
@@ -9160,7 +8743,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_697f5894c34dc15f74976f4c",
+        "capital_source_health_id": "capital_issuance_health_5c4c75b38c49d02d342b2b5f",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -9170,23 +8753,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172438,
+        "price_event_id": 172637,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 31.57,
+        "spot_price": 32.03,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -9337,7 +8920,7 @@
           "text": "Reject the APTV bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -9346,21 +8929,21 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 36.36,
+          "spot_price": 36.8,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
-          "error": "supporting excerpt was not found on the cited page",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
+          "error": null,
           "model": null,
           "provider": "deterministic_web_research",
           "status": "partial",
@@ -9396,7 +8979,16 @@
           "blockers": [],
           "current_synthesis": true,
           "primary_supporting_events": 0,
-          "researched_context_sources": [],
+          "researched_context_sources": [
+            {
+              "published_at": "2025-11-07",
+              "publisher": "Yahoo Finance",
+              "source_type": "secondary",
+              "supporting_excerpt": "Investors interested in stocks from the Automotive - Original Equipment sector have probably already heard of Aptiv PLC (APTV) and Modine (MOD). But which of",
+              "title": "APTV or MOD: Which Is the Better Value Stock Right Now?",
+              "url": "https://finance.yahoo.com/news/aptv-mod-better-value-stock-164004183.html"
+            }
+          ],
           "researched_primary_sources": [],
           "status": "complete",
           "synthesis_version": null
@@ -9517,10 +9109,10 @@
           "required": true
         }
       },
-      "rank": 4,
+      "rank": 3,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 4,
+      "research_rank": 3,
       "score": null,
       "score_components": {
         "age_days": 0.89,
@@ -9533,7 +9125,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_947a7cbfcb2867ce66d79367",
+        "capital_source_health_id": "capital_issuance_health_c7d7f4139c14c434b05bc0e9",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -9543,23 +9135,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172459,
+        "price_event_id": 172658,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 36.36,
+        "spot_price": 36.8,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -9710,7 +9302,7 @@
           "text": "Reject the DY bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -9719,20 +9311,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 172.89,
+          "spot_price": 178.0,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -9899,13 +9491,13 @@
           "required": true
         }
       },
-      "rank": 5,
+      "rank": 4,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 5,
+      "research_rank": 4,
       "score": null,
       "score_components": {
-        "age_days": 0.89,
+        "age_days": 1.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 25.0,
@@ -9915,7 +9507,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_022360c1e05fd7f127fcc260",
+        "capital_source_health_id": "capital_issuance_health_c82f7f4e2c8cecb9a599cdfd",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -9925,23 +9517,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172480,
+        "price_event_id": 172672,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 172.89,
+        "spot_price": 178.0,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -10092,7 +9684,7 @@
           "text": "Reject the FLEX bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -10107,7 +9699,7 @@
           "status": "unavailable"
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -10274,13 +9866,13 @@
           "required": true
         }
       },
-      "rank": 6,
+      "rank": 5,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 6,
+      "research_rank": 5,
       "score": null,
       "score_components": {
-        "age_days": 0.89,
+        "age_days": 1.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 25.0,
@@ -10290,7 +9882,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_e2d5a418d7771a83d82f1677",
+        "capital_source_health_id": "capital_issuance_health_9a7d5fc8fc08afbc25140dd2",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -10300,11 +9892,11 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172487,
+        "price_event_id": 172679,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
@@ -10460,7 +10052,7 @@
           "text": "Reject the FSLR bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -10469,20 +10061,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 145.04,
+          "spot_price": 146.32,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -10640,10 +10232,10 @@
           "required": true
         }
       },
-      "rank": 7,
+      "rank": 6,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 7,
+      "research_rank": 6,
       "score": null,
       "score_components": {
         "age_days": 0.89,
@@ -10656,7 +10248,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_cb1b558c23e0f01c309fe38e",
+        "capital_source_health_id": "capital_issuance_health_a48972871a61e06632334157",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -10666,23 +10258,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172494,
+        "price_event_id": 172686,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 145.04,
+        "spot_price": 146.32,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -10833,7 +10425,7 @@
           "text": "Reject the IESC bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -10842,20 +10434,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-05",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 193.52,
+          "spot_price": 188.18,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -11013,10 +10605,10 @@
           "required": true
         }
       },
-      "rank": 8,
+      "rank": 7,
       "recommendation": "review",
       "research_priority_score": 72.5,
-      "research_rank": 8,
+      "research_rank": 7,
       "score": null,
       "score_components": {
         "age_days": 0.89,
@@ -11029,7 +10621,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_9d6a77db456a80a777c2e575",
+        "capital_source_health_id": "capital_issuance_health_bd51f0f242f64340b08aae41",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -11039,29 +10631,411 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172515,
+        "price_event_id": 172707,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-05",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 193.52,
+        "spot_price": 188.18,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
       },
       "ticker": "IESC",
       "title": "IESC · contrarian dislocation"
+    },
+    {
+      "analysis_packet": {
+        "automatic_analysis": {
+          "missing_gate_count": 1,
+          "missing_gates": [
+            "reviewed_payoff"
+          ],
+          "status": "needs_research"
+        },
+        "company_assessment": {
+          "catalysts": [],
+          "criteria": [
+            {
+              "criterion": "balance_sheet",
+              "rationale": "Pass requires liabilities/assets at most 75% or current ratio at least 1.2; the looser 90%/1.0 boundary is partial.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "cash_generation",
+              "rationale": "Pass requires positive annual operating cash flow less reported capital expenditure.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "demand_durability",
+              "rationale": "Pass requires positive annual revenue growth; a decline no worse than 5% is partial.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "dilution_capital_allocation",
+              "rationale": "Pass requires annual diluted-share growth at most 2%; up to 5% is partial.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "margins_efficiency",
+              "rationale": "No current source-attributed observation is available.",
+              "source_ref": null,
+              "status": "missing"
+            },
+            {
+              "criterion": "profitability",
+              "rationale": "Pass requires positive annual net income without a decline greater than 20%; a larger positive-income decline is partial.",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            }
+          ],
+          "health_counts": {
+            "coverage_count": 5,
+            "fail_count": 0,
+            "missing_count": 1,
+            "partial_count": 0,
+            "pass_count": 5
+          },
+          "health_status": "acceptable",
+          "metrics": [
+            {
+              "criterion": "demand_durability",
+              "display": "17.7%",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Annual revenue growth",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "profitability",
+              "display": "309.7m",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Annual net income",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "profitability",
+              "display": "14.3%",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Annual net-income change",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "cash_generation",
+              "display": "362.7m",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Annual free cash flow",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            },
+            {
+              "criterion": "dilution_capital_allocation",
+              "display": "-0.6%",
+              "effective_at": "2025-12-31T00:00:00+00:00",
+              "label": "Diluted-share change",
+              "source_ref": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874238.json",
+              "status": "pass"
+            }
+          ],
+          "payoff_review": {
+            "instruction": "An authenticated human analyst must record STRL's entry, upside, invalidation, horizon, source, and rationale before promotion.",
+            "owner": "human_analyst",
+            "required_fields": [
+              "upside_price",
+              "invalidation_price",
+              "entry_condition",
+              "invalidation_condition",
+              "horizon_days",
+              "source_ref",
+              "rationale"
+            ],
+            "status": "needs_human",
+            "workflow": "authenticated_stage2_payoff_review"
+          },
+          "scope": "Company-specific annual SEC screen plus approved catalyst evidence; this is not a substitute for reviewed payoff analysis.",
+          "status": "needs_human"
+        },
+        "company_health": {
+          "coverage_count": 5,
+          "evidence_complete": true,
+          "promotion_eligible": true,
+          "required_coverage_count": 4,
+          "status": "acceptable"
+        },
+        "counter_case": {
+          "basis": [
+            "company_health:margins_efficiency"
+          ],
+          "status": "complete",
+          "text": "STRL may be a correct repricing rather than a temporary dislocation because margins efficiency is currently missing: No current source-attributed observation is available."
+        },
+        "framework": {
+          "complete": true,
+          "status": "proposal_pending"
+        },
+        "invalidation": {
+          "basis": [
+            "company_health:margins_efficiency"
+          ],
+          "status": "complete",
+          "text": "Reject the STRL bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
+        },
+        "market_price": {
+          "as_of": "2026-12-10",
+          "status": "available"
+        },
+        "materiality": {
+          "signals": [],
+          "status": "not_required",
+          "summary": "Catalyst materiality is not required for this lane."
+        },
+        "options": {
+          "as_of": "2026-12-10",
+          "confidence": "low",
+          "expiry": "ALL",
+          "provider": "ThetaData",
+          "put_call_open_interest_ratio": null,
+          "put_call_volume_ratio": null,
+          "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
+          "spot_price": 298.91,
+          "status": "unavailable",
+          "total_open_interest": null,
+          "total_volume": null
+        },
+        "prepublication_research": {
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
+          "error": null,
+          "model": null,
+          "provider": "deterministic_web_research",
+          "status": "partial",
+          "tasks": [
+            {
+              "escalated_from": null,
+              "evidence_required": "A specific alternative explanation grounded in the research packet.",
+              "gate": "counter_case",
+              "instruction": "Write a company- and event-specific sourced counter-case.",
+              "owner": "research_agent",
+              "status": "completed"
+            },
+            {
+              "escalated_from": null,
+              "evidence_required": "A ticker-specific, falsifiable condition with a time or measurable outcome.",
+              "gate": "invalidation",
+              "instruction": "Define a measurable observation that would invalidate the thesis.",
+              "owner": "research_agent",
+              "status": "completed"
+            },
+            {
+              "escalated_from": null,
+              "evidence_required": "Reviewed evidence that satisfies the gate.",
+              "gate": "reviewed_payoff",
+              "instruction": "Resolve reviewed payoff.",
+              "owner": "human_analyst",
+              "status": "needs_human"
+            }
+          ]
+        },
+        "source": {
+          "atomic_event": true,
+          "blockers": [],
+          "current_synthesis": true,
+          "primary_supporting_events": 0,
+          "researched_context_sources": [
+            {
+              "published_at": "2026-12-08",
+              "publisher": "quiverquant",
+              "source_type": "secondary",
+              "supporting_excerpt": "We just received data on a new analyst forecast for $STRL. Brian Brophy from Stifel set a price target of 481.0 for STRL. To track",
+              "title": "New Analyst Forecast: $STRL Given $481 Price Target",
+              "url": "https://www.quiverquant.com/news/New+Analyst+Forecast%3A+%24STRL+Given+%24481+Price+Target"
+            }
+          ],
+          "researched_primary_sources": [],
+          "status": "complete",
+          "synthesis_version": null
+        }
+      },
+      "blocker_explanations": [
+        {
+          "code": "framework_proposal_pending",
+          "detail": "A proposed company framework is waiting for human review.",
+          "label": "Framework review pending"
+        },
+        {
+          "code": "qualification_enrichment_pending",
+          "detail": "Qualification is waiting for missing company or source evidence.",
+          "label": "More evidence required"
+        },
+        {
+          "code": "watchlist_admission_required",
+          "detail": "The opportunity has not been explicitly admitted to the governed watchlist.",
+          "label": "Governed watchlist admission required"
+        },
+        {
+          "code": "reviewed_payoff_missing",
+          "detail": "Upside, entry, and invalidation assumptions have not been reviewed.",
+          "label": "Payoff and invalidation not reviewed"
+        }
+      ],
+      "blockers": [
+        "framework_proposal_pending",
+        "qualification_enrichment_pending",
+        "watchlist_admission_required",
+        "reviewed_payoff_missing"
+      ],
+      "counter_case": "STRL may be a correct repricing rather than a temporary dislocation because margins efficiency is currently missing: No current source-attributed observation is available.",
+      "direction": "bull",
+      "entry_condition": "Not reviewed — complete the Stage 2 payoff review before promotion.",
+      "framework_status": "proposal_pending",
+      "health_status": "acceptable",
+      "invalidation": "Reject the STRL bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment.",
+      "investment_readiness_score": null,
+      "lane": "contrarian",
+      "materiality": {
+        "signals": [],
+        "status": "not_required",
+        "summary": "Catalyst materiality is not required for this lane."
+      },
+      "missing_analysis_gate_explanations": [
+        {
+          "code": "reviewed_payoff",
+          "detail": "A human analyst must review entry, upside, invalidation, horizon, source, and rationale in Stage 2.",
+          "label": "Reviewed payoff missing"
+        }
+      ],
+      "missing_analysis_gates": [
+        "reviewed_payoff"
+      ],
+      "monitoring_label": "research validation",
+      "next_action": "Complete: reviewed payoff.",
+      "promotion_audit": {
+        "atomic_event": {
+          "passed": true,
+          "required": false
+        },
+        "catalyst_review": {
+          "passed": true,
+          "required": false
+        },
+        "company_assessment": {
+          "passed": true,
+          "required": true
+        },
+        "company_evidence": {
+          "passed": true,
+          "required": true
+        },
+        "company_health": {
+          "passed": true,
+          "required": true
+        },
+        "counter_case": {
+          "passed": true,
+          "required": true
+        },
+        "current_synthesis": {
+          "passed": true,
+          "required": true
+        },
+        "framework_recommendation": {
+          "passed": true,
+          "required": true
+        },
+        "invalidation": {
+          "passed": true,
+          "required": true
+        },
+        "market_price": {
+          "passed": true,
+          "required": true
+        },
+        "materiality_classified": {
+          "passed": true,
+          "required": false
+        },
+        "options_source_evaluated": {
+          "passed": true,
+          "required": true
+        },
+        "primary_source": {
+          "passed": true,
+          "required": false
+        },
+        "reviewed_payoff": {
+          "passed": false,
+          "required": true
+        },
+        "source_quality": {
+          "passed": true,
+          "required": true
+        }
+      },
+      "rank": 8,
+      "recommendation": "review",
+      "research_priority_score": 72.5,
+      "research_rank": 8,
+      "score": null,
+      "score_components": {
+        "age_days": 1.89,
+        "company_evidence": 22.5,
+        "governance_readiness": 5.0,
+        "recency": 25.0,
+        "source_evidence": 20.0,
+        "total": 72.5
+      },
+      "stage": "research_queue",
+      "statuses": {
+        "capital_issuance": "healthy",
+        "capital_source_health_id": "capital_issuance_health_2c33c74fda631f4943e74e63",
+        "catalyst": "not_required",
+        "catalyst_observation_id": null,
+        "framework": "proposal_pending",
+        "investment_candidate_id": null,
+        "investment_grade": "not_graded",
+        "investment_grade_id": null,
+        "investment_proposal_id": null,
+        "issuer_fundamentals": "acceptable",
+        "market_price": "available",
+        "market_price_as_of": "2026-12-10",
+        "membership_id": null,
+        "payoff": "missing",
+        "payoff_assumption_id": null,
+        "price_event_id": 172763,
+        "qualification": "enrichment_pending",
+        "recommendation": "none"
+      },
+      "theta": {
+        "as_of": "2026-12-10",
+        "confidence": "low",
+        "expiry": "ALL",
+        "provider": "ThetaData",
+        "put_call_open_interest_ratio": null,
+        "put_call_volume_ratio": null,
+        "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
+        "spot_price": 298.91,
+        "status": "unavailable",
+        "total_open_interest": null,
+        "total_volume": null
+      },
+      "ticker": "STRL",
+      "title": "STRL · contrarian dislocation"
     },
     {
       "analysis_packet": {
@@ -11209,7 +11183,7 @@
           "text": "Reject the GE bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -11225,7 +11199,7 @@
           "status": "unavailable"
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -11447,7 +11421,7 @@
       "research_rank": 9,
       "score": null,
       "score_components": {
-        "age_days": 91.89,
+        "age_days": 92.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -11457,7 +11431,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_6033a9e823a6bb24e287fd18",
+        "capital_source_health_id": "capital_issuance_health_c3ef59b718f34bb36649e398",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -11467,11 +11441,11 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172508,
+        "price_event_id": 172700,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
@@ -11629,7 +11603,7 @@
           "text": "Reject the NVT bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -11639,20 +11613,20 @@
           "summary": "The catalyst discloses a quantitative commercial commitment."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 109.35,
+          "spot_price": 113.9,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -11860,7 +11834,7 @@
       "research_rank": 10,
       "score": null,
       "score_components": {
-        "age_days": 106.89,
+        "age_days": 107.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -11870,7 +11844,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_a478fd8253c76f65ae1f2d32",
+        "capital_source_health_id": "capital_issuance_health_02bff5e4042b9f309bf40d23",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -11880,23 +11854,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172557,
+        "price_event_id": 172749,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 109.35,
+        "spot_price": 113.9,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -12052,7 +12026,7 @@
           "text": "Reject the T bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -12062,20 +12036,20 @@
           "summary": "The available evidence does not establish commercial materiality."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 22.89,
+          "spot_price": 22.33,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -12327,7 +12301,7 @@
       "research_rank": 11,
       "score": null,
       "score_components": {
-        "age_days": 104.89,
+        "age_days": 105.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -12337,7 +12311,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_feb5c329b998903533be7f9e",
+        "capital_source_health_id": "capital_issuance_health_4ab5b45d8f5d32a01a2aeed7",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -12347,23 +12321,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172571,
+        "price_event_id": 172770,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 22.89,
+        "spot_price": 22.33,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -12519,7 +12493,7 @@
           "text": "Reject the APP bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -12529,20 +12503,20 @@
           "summary": "The available evidence does not establish commercial materiality."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 433.38,
+          "spot_price": 437.0,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -12794,7 +12768,7 @@
       "research_rank": 12,
       "score": null,
       "score_components": {
-        "age_days": 118.89,
+        "age_days": 119.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -12804,7 +12778,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_ff58701d3ffec618d0621524",
+        "capital_source_health_id": "capital_issuance_health_cda425247e52fecd9d5d17c0",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -12814,23 +12788,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172452,
+        "price_event_id": 172651,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 433.38,
+        "spot_price": 437.0,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -12984,7 +12958,7 @@
           "text": "Reject the FTV bull thesis within 60 days if balance sheet remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -13000,7 +12974,7 @@
           "status": "unavailable"
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "supporting excerpt was not found on the cited page",
           "model": null,
           "provider": "deterministic_web_research",
@@ -13213,7 +13187,7 @@
       "research_rank": 13,
       "score": null,
       "score_components": {
-        "age_days": 167.89,
+        "age_days": 168.89,
         "company_evidence": 20.0,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -13223,7 +13197,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_287c1a960b16988741fe4679",
+        "capital_source_health_id": "capital_issuance_health_e037436f77ceabeb18aad0ce",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -13233,11 +13207,11 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172501,
+        "price_event_id": 172693,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
@@ -13398,7 +13372,7 @@
           "text": "Reject the NDAQ bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -13408,21 +13382,21 @@
           "summary": "The available evidence does not establish commercial materiality."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 116.02,
+          "spot_price": 115.96,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
-          "error": "supporting excerpt was not found on the cited page",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
+          "error": null,
           "model": null,
           "provider": "deterministic_web_research",
           "status": "partial",
@@ -13673,7 +13647,7 @@
       "research_rank": 14,
       "score": null,
       "score_components": {
-        "age_days": 119.89,
+        "age_days": 120.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -13683,7 +13657,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_e49f1ccd2bdcfc1a78113eb6",
+        "capital_source_health_id": "capital_issuance_health_418f2a2ee84158b09e0b2605",
         "catalyst": "discovery_only",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -13693,23 +13667,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172550,
+        "price_event_id": 172742,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 116.02,
+        "spot_price": 115.96,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -13860,7 +13834,7 @@
           "text": "Reject the KLAC bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -13869,20 +13843,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 139.71,
+          "spot_price": 143.6,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -14064,7 +14038,7 @@
       "research_rank": 15,
       "score": null,
       "score_components": {
-        "age_days": 151.89,
+        "age_days": 152.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -14074,7 +14048,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_b3bbd9315be39e3e28b10429",
+        "capital_source_health_id": "capital_issuance_health_c7ee165a586d867c0f54b234",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -14084,23 +14058,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172529,
+        "price_event_id": 172721,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 139.71,
+        "spot_price": 143.6,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -14251,7 +14225,7 @@
           "text": "Reject the AMAT bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -14260,20 +14234,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 316.38,
+          "spot_price": 325.98,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -14455,7 +14429,7 @@
       "research_rank": 16,
       "score": null,
       "score_components": {
-        "age_days": 151.89,
+        "age_days": 152.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -14465,7 +14439,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_58930de12bacd15144e488e7",
+        "capital_source_health_id": "capital_issuance_health_dbf235cc39571104ed1609d3",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -14475,23 +14449,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172431,
+        "price_event_id": 172630,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 316.38,
+        "spot_price": 325.98,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -14635,7 +14609,7 @@
           "text": "Reject the LRCX bull thesis within 60 days if cash generation remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -14644,20 +14618,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 188.97,
+          "spot_price": 191.72,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "supporting excerpt was not found on the cited page",
           "model": null,
           "provider": "deterministic_web_research",
@@ -14846,7 +14820,7 @@
       "research_rank": 17,
       "score": null,
       "score_components": {
-        "age_days": 151.89,
+        "age_days": 152.89,
         "company_evidence": 20.0,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -14856,7 +14830,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_4858c7298200265cbc63874e",
+        "capital_source_health_id": "capital_issuance_health_d3a7392e600832eff2deed0a",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -14866,23 +14840,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172536,
+        "price_event_id": 172728,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 188.97,
+        "spot_price": 191.72,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -15034,7 +15008,7 @@
           "text": "Reject the MU bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -15043,20 +15017,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 665.15,
+          "spot_price": 739.08,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -15245,7 +15219,7 @@
       "research_rank": 18,
       "score": null,
       "score_components": {
-        "age_days": 92.89,
+        "age_days": 93.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -15255,7 +15229,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_195f5553e6f4a38a387e616b",
+        "capital_source_health_id": "capital_issuance_health_bf760613ac7f5c9d7e96b7a5",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -15265,23 +15239,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172543,
+        "price_event_id": 172735,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 665.15,
+        "spot_price": 739.08,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -15432,7 +15406,7 @@
           "text": "Reject the CEG bull thesis within 60 days if margins efficiency remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -15441,20 +15415,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 240.12,
+          "spot_price": 242.32,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": null,
           "model": null,
           "provider": "deterministic_web_research",
@@ -15636,7 +15610,7 @@
       "research_rank": 19,
       "score": null,
       "score_components": {
-        "age_days": 158.89,
+        "age_days": 159.89,
         "company_evidence": 22.5,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -15646,7 +15620,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_c0d7f86d9b43b05582a0e3a2",
+        "capital_source_health_id": "capital_issuance_health_55795e634a9231f3b33136d7",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -15656,23 +15630,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172466,
+        "price_event_id": 172665,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 240.12,
+        "spot_price": 242.32,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -15824,7 +15798,7 @@
           "text": "Reject the AMZN bull thesis within 60 days if balance sheet remains missing or deteriorates in the next sourced company assessment."
         },
         "market_price": {
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "status": "available"
         },
         "materiality": {
@@ -15833,20 +15807,20 @@
           "summary": "Catalyst materiality is not required for this lane."
         },
         "options": {
-          "as_of": "2026-12-05",
+          "as_of": "2026-12-10",
           "confidence": "low",
           "expiry": "ALL",
           "provider": "ThetaData",
           "put_call_open_interest_ratio": null,
           "put_call_volume_ratio": null,
           "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-          "spot_price": 254.52,
+          "spot_price": 257.55,
           "status": "unavailable",
           "total_open_interest": null,
           "total_volume": null
         },
         "prepublication_research": {
-          "attempted_at": "2026-12-09T21:20:03.195598+00:00",
+          "attempted_at": "2026-12-10T21:20:02.798954+00:00",
           "error": "source verification failed: HTTPError",
           "model": null,
           "provider": "deterministic_web_research",
@@ -16027,7 +16001,7 @@
       "research_rank": 20,
       "score": null,
       "score_components": {
-        "age_days": 123.89,
+        "age_days": 124.89,
         "company_evidence": 20.0,
         "governance_readiness": 5.0,
         "recency": 0.0,
@@ -16037,7 +16011,7 @@
       "stage": "research_queue",
       "statuses": {
         "capital_issuance": "healthy",
-        "capital_source_health_id": "capital_issuance_health_fb6648058e412dcacf3f53f0",
+        "capital_source_health_id": "capital_issuance_health_5c257ea3ede1de998a7fbeef",
         "catalyst": "not_required",
         "catalyst_observation_id": null,
         "framework": "proposal_pending",
@@ -16047,23 +16021,23 @@
         "investment_proposal_id": null,
         "issuer_fundamentals": "acceptable",
         "market_price": "available",
-        "market_price_as_of": "2026-12-09",
+        "market_price_as_of": "2026-12-10",
         "membership_id": null,
         "payoff": "missing",
         "payoff_assumption_id": null,
-        "price_event_id": 172445,
+        "price_event_id": 172644,
         "qualification": "enrichment_pending",
         "recommendation": "none"
       },
       "theta": {
-        "as_of": "2026-12-05",
+        "as_of": "2026-12-10",
         "confidence": "low",
         "expiry": "ALL",
         "provider": "ThetaData",
         "put_call_open_interest_ratio": null,
         "put_call_volume_ratio": null,
         "reason": "A generic options snapshot exists, but no ThetaData-confirmed fields are present.",
-        "spot_price": 254.52,
+        "spot_price": 257.55,
         "status": "unavailable",
         "total_open_interest": null,
         "total_volume": null
@@ -16079,19 +16053,19 @@
   },
   "transitions": {
     "entered": [
-      "FLEX"
+      "STRL"
     ],
     "left": [
       {
-        "current_score": 72.5,
+        "current_score": 72.14,
         "lane": "contrarian",
-        "previous_rank": 8,
-        "previous_score": 72.5,
+        "previous_rank": 2,
+        "previous_score": 79.14,
         "reason": "below_lane_quota_or_global_cutoff",
-        "ticker": "STRL"
+        "ticker": "CELH"
       }
     ],
-    "previous_as_of": "2026-12-08T21:20:01.843723+00:00",
+    "previous_as_of": "2026-12-09T21:20:03.195598+00:00",
     "retained": [
       "AMAT",
       "AMKR",
@@ -16099,8 +16073,8 @@
       "APP",
       "APTV",
       "CEG",
-      "CELH",
       "DY",
+      "FLEX",
       "FSLR",
       "FTV",
       "GE",
@@ -16114,5 +16088,5 @@
       "T"
     ]
   },
-  "universe_count": 6517
+  "universe_count": 6567
 }
