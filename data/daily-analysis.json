@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:21:27",
-  "source_generated_at": "2026-12-16T15:20:04.002755+00:00",
+  "generated_at": "2026-12-28T17:31:46",
+  "source_generated_at": "2026-12-28T15:20:05.833454+00:00",
   "mode": "daily_analysis_site_export",
   "oracle_model": "gpt-5.5",
   "title": "Portfolio news scan complete",
@@ -34,88 +34,436 @@
     "held_position_updates": []
   },
   "general": {
-    "summary": "General analysis is macro-first: 8 macro headline(s), 0 macro event(s), 0 direct company event(s), 0 generated read-through candidate(s), 0 read-through theme observation(s), ThetaData status=ok.",
+    "summary": "General analysis is macro-first: 2 macro headline(s), 0 macro event(s), 0 direct company event(s), 15 generated read-through candidate(s), 3 read-through theme observation(s), ThetaData status=ok.",
     "source_artifact": "data/gpt_news_discovery/latest.json",
-    "generated_at": "2026-12-16T14:40:02.743836+00:00",
+    "generated_at": "2026-12-28T14:40:05.021160+00:00",
     "macro_climate": {
       "status": "ok",
       "price_snapshot": {
-        "title": "Market price snapshot: SPY 692.27 (+0.54% last close); WTI oil 78.03 (+2.56% last close); Gold 3663.30 (-2.00% last close)",
+        "title": "Market price snapshot: SPY 735.46 (-0.64% last close); WTI oil 80.79 (-0.17% last close); Gold 3605.10 (-1.14% last close)",
         "url": "yfinance://SPY,CL=F,GC=F",
-        "published_at": "2026-12-16",
+        "published_at": "2026-12-28",
         "snippet": "Macro context only. Use this with Fed, geopolitical, oil, and gold headlines to infer sector read-throughs; do not treat ETFs or commodities as stock picks.",
         "category_hint": "macro_market_climate"
       },
       "price_moves": {
-        "SPY": 0.54,
-        "WTI oil": 2.56,
-        "Gold": -2.0
+        "SPY": -0.64,
+        "WTI oil": -0.17,
+        "Gold": -1.14
       },
       "tone": "mixed",
       "headlines": [
         {
-          "title": "Producer price data adds to Wall Street's rate worries - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjUyNk9vOS0yLWpibC01RklsdC1RZTd2UThiXzI5TmpsVm9hUDBmdE1jc0ZaQ2dqSEZ5czAyV2JmSHFMOUVZNGxVR0haT1R5WkxtQUhPaDc4RFFPYXZnOVZvTWJpY1cyOThvajFXbjdGUENTWVR3QThzTHVTUGktZ295ekdUTW5hM2toN0FPQUlYOHdPUk1OYi13?oc=5",
-          "published_at": "2026-12-15",
-          "snippet": "Producer price data adds to Wall Street's rate worries &nbsp;&nbsp; Yahoo Finance",
+          "title": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn\u2019t In the Mood - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3dKSFVFMEFUVFNfVmFLM2RmcHZEbkl6TUZtUEtPTFJQWmxhbEtkRjN1VFoweDA0QVJCbFZwZHY4aTlfQ1ZxOGloRndicG1QLUkwM2UxTXUtLWJrWDd2VFpoVG9DVVdRWHZ2US13MWFDeVkzSVZGdFhxRVFZbklyYVVPUzVyZjg3bDRCemo3NDkwbGk0azIyX0xvOGF4UmNVQ3lTUHVwUkN4U3hHUE44eg?oc=5",
+          "published_at": "2026-12-21",
+          "snippet": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn\u2019t In the Mood &nbsp;&nbsp; 24/7 Wall St.",
           "category_hint": "macro_market_climate"
         },
         {
-          "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVFRKU21DMWp6TUstbTdpeDZaX2FaeVdreWVfdU5aUnhxNVcxRTJpY0xFX3I3aHY0YTNuMjBtLVZYWlljRGJ6ZHJEZEJSeDFsbEs5V0k2a19iWlh0eUZMZXJYd3ZHbThVUkI5LUpyOFdDcXh5YWZtY2tCTXlUeGg1dU9wbk5nZi02dS1pNWJvUW1aZmNWZGh0X2xQQXhmTS1DTGhaU2xoMjlJT3lRSFRSaTh2QmVkTDNGWHRhRHZGek1WSE5j?oc=5",
-          "published_at": "2026-12-15",
-          "snippet": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates &nbsp;&nbsp; The Motley Fool",
-          "category_hint": "macro_market_climate"
-        },
-        {
-          "title": "Longest Negative Market Signal Since 2018: How The Fed Will Unlock The Next Big Breakout - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSEtXS1lFTzVZaElGQXotMzNOZGwydTRIZmVYWDQ2VWhFVjdIOFFyeHlja1lOWmpSeTdRaTJ1MjJaa21vMnFRZENEa0wtMUhRbGdtYVZ5NGlxZGozNmZhc2h6VjE0d3V5ak43S0ozdS1raGVTNm13NnN6UUhiOG5TM212c2MxcUhZdWJTTkt4UEx6N0RYdk9QWjRPeFlkbjNidndQSGthblVKMjZPeW5ta2JrVXh0aWoxX2w1cQ?oc=5",
-          "published_at": "2026-12-15",
-          "snippet": "Longest Negative Market Signal Since 2018: How The Fed Will Unlock The Next Big Breakout &nbsp;&nbsp; Seeking Alpha",
-          "category_hint": "macro_market_climate"
-        },
-        {
-          "title": "Tom Lee Says Wall Street Is \u2018Over-Correcting\u2019 On Fed Rate Hike Fears \u2014 He Is Still \u2018Buying The AI Dip\u2019 - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNWVmTEs2d3NGeUZLNnp4R0FsdW1SYi1wdUZxODU4YzdQRTlTUkExSEE4V29YTDc1SEY1bThPUFBiMUY3bXp5VnpUellVYzR0cF9LOGMwX3NKZ0Joc05iSjJoSW1XcTJaQlhtRElRNEN3VWRXTEJIeTU1S3lBV0FJTVUwZS1Sbzdiay0xcGVPWHJnVTZ2ZWFINDhqZmxEU2xDRFpyT3Qwbld4ajItekxKeE44dlZOMXhPSGl2eTZSaF9GNUU5ektmY0JuMmcxaGlSTkZnUExn?oc=5",
-          "published_at": "2026-12-16",
-          "snippet": "Tom Lee Says Wall Street Is \u2018Over-Correcting\u2019 On Fed Rate Hike Fears \u2014 He Is Still \u2018Buying The AI Dip\u2019 &nbsp;&nbsp; Stocktwits",
-          "category_hint": "macro_market_climate"
-        },
-        {
-          "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-          "published_at": "2026-12-16",
-          "snippet": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus &nbsp;&nbsp; Reuters",
-          "category_hint": "macro_market_climate"
-        },
-        {
-          "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWV9rTU1KOFV5Wk50SFZjb01DblJxT085OUZxZnN0dXItM1RBeExDZnp5MDUyd2NYMUxIQTlVNkZZYmFyLVJEUnNGTkpaLTZZdEZuQm5aOEJhR1lkZVB5UGhQOHc0Si0zM09tWkdRZGZmbXJScFhhWFhuel9MTEJpU1ZR0gGHAUFVX3lxTFA0M29xT1gtWkNzV1JDNjZ1V0dRZzhVdlRmZ0VOUDlxUXJFdXdhR0Itc3pwRlZUYXcxbGM2eGxPc2dTcnZJTHA4dzhzMEEwdE1yczNkcVBPMDYwWWlTNGV5dUMxYnE4WC1XMTc1aE9udER5ODcxX2VWdUF1ZkdjSDhncWpzM09OTQ?oc=5",
-          "published_at": "2026-12-15",
-          "snippet": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive &nbsp;&nbsp; CNBC",
-          "category_hint": "macro_market_climate"
-        },
-        {
-          "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-          "published_at": "2026-12-16",
-          "snippet": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation &nbsp;&nbsp; Bloomberg.com",
-          "category_hint": "macro_market_climate"
-        },
-        {
-          "title": "Gold and silver prices slide as as markets digest mixed U.S. retail sales \u2013 Kitco AM Report - Kitco",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYm9FZEpFMjl0NnJmdFFfME5RTkZjeWJnWUVjaUtVcUtwbi1zTm9RaXhwb0N2V1o0QVl3dHlMYkRtZFl1RFNldm1UTjBZUjl2cEFoNVE4clk5alJ6Xzc0cFpJcG11N0hWa3ZqY29JS0hjRURfaFNCS2RhYmZWTGUyUGNTakdmdVlfN1djY0s2ZS1Gc3pwNjVUX1ZGMHlNTi1jSTJhb0NpVm8tODZlNUUwNDBRaEN0ZWJJeWp4SA?oc=5",
-          "published_at": "2026-12-16",
-          "snippet": "Gold and silver prices slide as as markets digest mixed U.S. retail sales \u2013 Kitco AM Report &nbsp;&nbsp; Kitco",
+          "title": "Market Movers blog: US markets begin fresh rally despite rise in inflation - Investment Week",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+          "published_at": "2026-12-23",
+          "snippet": "Market Movers blog: US markets begin fresh rally despite rise in inflation &nbsp;&nbsp; Investment Week",
           "category_hint": "macro_market_climate"
         }
       ],
-      "summary": "Market price snapshot: SPY 692.27 (+0.54% last close); WTI oil 78.03 (+2.56% last close); Gold 3663.30 (-2.00% last close) 8 macro headline(s) cover rates, geopolitics, oil, gold, or broad market climate. Deterministic macro tone: mixed."
+      "summary": "Market price snapshot: SPY 735.46 (-0.64% last close); WTI oil 80.79 (-0.17% last close); Gold 3605.10 (-1.14% last close) 2 macro headline(s) cover rates, geopolitics, oil, gold, or broad market climate. Deterministic macro tone: mixed."
     },
     "market_wide_events": [],
     "notable_company_events": [],
-    "read_through_candidates": [],
-    "theme_observations": [],
+    "read_through_candidates": [
+      {
+        "ticker": "GEV",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: GEV could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.68,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: NVDA could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "AVGO",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: AVGO could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "COHR",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: COHR could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.68,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "ACM",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: ACM could benefit from data center ai infrastructure via engineering, construction, and electrical contracting demand from data-center buildouts.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "builders_engineering",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "ETN",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: ETN could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "HUBB",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: HUBB could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "TLN",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: TLN could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "OKLO",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: OKLO could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: AMD could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "MRVL",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MRVL could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "MU",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MU could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "LITE",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: LITE could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "EQIX",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: EQIX could benefit from data center ai infrastructure via leased data-center capacity and colocation demand.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "data_center_reits",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "leased data-center capacity and colocation demand",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      },
+      {
+        "ticker": "IRM",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: IRM could benefit from data center ai infrastructure via leased data-center capacity and colocation demand.",
+        "confidence": 0.6,
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "data_center_reits",
+        "parent_ticker": "GEV",
+        "beneficiary_reason": "leased data-center capacity and colocation demand",
+        "macro_only": false,
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ]
+      }
+    ],
+    "theme_observations": [
+      {
+        "theme_id": "data_center_ai_infrastructure",
+        "trigger_title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+        "trigger_url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95",
+        "matched_patterns": [
+          "data center"
+        ],
+        "generated_beneficiaries": [
+          {
+            "ticker": "ACM",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "PWR",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "MTZ",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "J",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "ETN",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "VRT",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "GEV",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "HUBB",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "POWL",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "CEG",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "VST",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "NRG",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          }
+        ],
+        "training_label": null
+      },
+      {
+        "theme_id": "data_center_ai_infrastructure",
+        "trigger_title": "Oracle Stock Shows Where An AI Bubble Would Burst",
+        "trigger_url": "https://finnhub.io/api/news?id=3fd5a7f079eded527459bd7b63adb1b17dc412233818a6715801e16ee444e6f0",
+        "matched_patterns": [
+          "data center"
+        ],
+        "generated_beneficiaries": [],
+        "training_label": null
+      },
+      {
+        "theme_id": "data_center_ai_infrastructure",
+        "trigger_title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall - Yahoo Finance",
+        "trigger_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5",
+        "matched_patterns": [
+          "ai infrastructure"
+        ],
+        "generated_beneficiaries": [],
+        "training_label": null
+      }
+    ],
     "theta_market": {
       "status": "ok",
       "latest_scan_date": "2026-08-12",
@@ -135,9 +483,506 @@
       "bearish_flow": [],
       "held_overlap": []
     },
-    "new_tickers": [],
+    "new_tickers": [
+      "ACM",
+      "AMD",
+      "AVGO",
+      "COHR",
+      "EQIX",
+      "ETN",
+      "GEV",
+      "HUBB",
+      "IRM",
+      "LITE",
+      "MRVL",
+      "MU",
+      "NVDA",
+      "OKLO",
+      "TLN"
+    ],
     "portfolio_read_throughs": [],
-    "scored_picks": [],
+    "scored_picks": [
+      {
+        "pick_id": "fa2dd1e4fec92b46",
+        "ticker": "ACM",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: ACM could benefit from data center ai infrastructure via engineering, construction, and electrical contracting demand from data-center buildouts.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "5974a374db320cb3",
+        "ticker": "ETN",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: ETN could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "f0970e5e7a185671",
+        "ticker": "GEV",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: GEV could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.68,
+        "theta_adjusted_confidence": 0.68,
+        "pick_score": 33,
+        "pick_score_reason": "theta-adjusted confidence 0.68; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "ce231f0b19570d1f",
+        "ticker": "HUBB",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: HUBB could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "850e5d1972ee024c",
+        "ticker": "TLN",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: TLN could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "8674f2395079b35b",
+        "ticker": "OKLO",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: OKLO could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "8fda5ef7f9dbec0b",
+        "ticker": "NVDA",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: NVDA could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "theta_adjusted_confidence": 0.68,
+        "pick_score": 33,
+        "pick_score_reason": "theta-adjusted confidence 0.68; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "972542319ea7d296",
+        "ticker": "AMD",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: AMD could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "917a2f6a7cf6f2ae",
+        "ticker": "AVGO",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: AVGO could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.68,
+        "theta_adjusted_confidence": 0.68,
+        "pick_score": 33,
+        "pick_score_reason": "theta-adjusted confidence 0.68; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "1c8ad9d3cec4c092",
+        "ticker": "MRVL",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MRVL could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "017fa58c6b718d90",
+        "ticker": "MU",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: MU could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "8058721401b97906",
+        "ticker": "LITE",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: LITE could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "1c57f4c2342cff50",
+        "ticker": "COHR",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: COHR could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "confidence": 0.68,
+        "theta_adjusted_confidence": 0.68,
+        "pick_score": 33,
+        "pick_score_reason": "theta-adjusted confidence 0.68; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "25cd2f32e7f64505",
+        "ticker": "EQIX",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: EQIX could benefit from data center ai infrastructure via leased data-center capacity and colocation demand.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      },
+      {
+        "pick_id": "7547e5897c2b81e1",
+        "ticker": "IRM",
+        "direction": "bull",
+        "type": "sector_catalyst",
+        "summary": "Indirect beneficiary thesis: IRM could benefit from data center ai infrastructure via leased data-center capacity and colocation demand.",
+        "confidence": 0.6,
+        "theta_adjusted_confidence": 0.6,
+        "pick_score": 29,
+        "pick_score_reason": "theta-adjusted confidence 0.60; no usable ThetaData confirmation; indirect read-through",
+        "pick_score_features": {
+          "direction": "bull",
+          "directness": "indirect",
+          "macro_only": false,
+          "theta_alignment": "no_data",
+          "flow_score": null,
+          "flow_score_v2": null,
+          "td_put_call_ratio": null,
+          "bullish_streak": 0,
+          "bearish_streak": 0,
+          "atm_iv_30d": null,
+          "cap": 70
+        },
+        "entry_price": null,
+        "outcome_tracking": {
+          "status": "active",
+          "cadence_trading_days": 5,
+          "next_horizon_trading_days": 5,
+          "latest_judgment": null,
+          "history": []
+        }
+      }
+    ],
     "general_stale": false,
     "watch_items": [],
     "caveats": [
@@ -160,7 +1005,7 @@
     "LLM oracle unavailable; deterministic fallback used."
   ],
   "general_news": {
-    "generated_at": "2026-12-16T14:40:02.743836+00:00",
+    "generated_at": "2026-12-28T14:40:05.021160+00:00",
     "seed_tickers": [
       "AVGO",
       "COHR",
@@ -175,13 +1020,589 @@
       "TLX",
       "TSM"
     ],
-    "event_count": 0,
-    "theme_observation_count": 0,
-    "events": [],
-    "theme_observations": [],
+    "event_count": 15,
+    "theme_observation_count": 3,
+    "events": [
+      {
+        "ticker": "ACM",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: ACM could benefit from data center ai infrastructure via engineering, construction, and electrical contracting demand from data-center buildouts.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=builders_engineering; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "builders_engineering",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "ETN",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: ETN could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=power_equipment; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "GEV",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.68,
+        "summary": "Indirect beneficiary thesis: GEV could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=power_equipment; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "HUBB",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: HUBB could benefit from data center ai infrastructure via power distribution, backup power, switchgear, and thermal-management equipment demand.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=power_equipment; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "power_equipment",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "TLN",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: TLN could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=energy_supply; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "OKLO",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: OKLO could benefit from data center ai infrastructure via incremental electricity and firm-power demand from AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=energy_supply; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "incremental electricity and firm-power demand from AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "energy_supply",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "NVDA",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.68,
+        "summary": "Indirect beneficiary thesis: NVDA could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "AMD",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: AMD could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "AVGO",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.68,
+        "summary": "Indirect beneficiary thesis: AVGO could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "MRVL",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: MRVL could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "MU",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: MU could benefit from data center ai infrastructure via accelerator, memory, switching, and networking content for AI workloads.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=chips_networking; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "accelerator, memory, switching, and networking content for AI workloads",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "chips_networking",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "LITE",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: LITE could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=optics_cable_connectivity; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "COHR",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.68,
+        "summary": "Indirect beneficiary thesis: COHR could benefit from data center ai infrastructure via fiber, optical components, connectors, and high-speed cabling inside AI data centers.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=optics_cable_connectivity; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "optics_cable_connectivity",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "EQIX",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: EQIX could benefit from data center ai infrastructure via leased data-center capacity and colocation demand.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=data_center_reits; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "leased data-center capacity and colocation demand",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "data_center_reits",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      },
+      {
+        "ticker": "IRM",
+        "type": "sector_catalyst",
+        "event_date": "2026-12-28",
+        "direction": "bull",
+        "confidence": 0.6,
+        "summary": "Indirect beneficiary thesis: IRM could benefit from data center ai infrastructure via leased data-center capacity and colocation demand.",
+        "note": "Read-through theme=data_center_ai_infrastructure bucket=data_center_reits; tracking-only until direct orders, customer wins, or guidance evidence appears.",
+        "beneficiary_reason": "leased data-center capacity and colocation demand",
+        "directness": "indirect",
+        "theme_id": "data_center_ai_infrastructure",
+        "theme_bucket": "data_center_reits",
+        "parent_ticker": "GEV",
+        "evidence": [
+          {
+            "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+            "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95"
+          }
+        ],
+        "source": "gpt_news",
+        "query_id": "read_through_data_center_ai_infrastructure",
+        "scoring_eligible": 0
+      }
+    ],
+    "theme_observations": [
+      {
+        "theme_id": "data_center_ai_infrastructure",
+        "item_index": 13,
+        "matched_patterns": [
+          "data center"
+        ],
+        "trigger": {
+          "source": "finnhub_company",
+          "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+          "url": "https://finnhub.io/api/news?id=74d756258a9b0c086ea7acce59e813cf2097633ba6776ae37bc3a0f8f1a80d95",
+          "published_at": "2026-12-28",
+          "tickers": [
+            "GEV"
+          ]
+        },
+        "generated_beneficiaries": [
+          {
+            "ticker": "ACM",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "PWR",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "MTZ",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "J",
+            "bucket": "builders_engineering",
+            "reason": "engineering, construction, and electrical contracting demand from data-center buildouts",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "ETN",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "VRT",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "GEV",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "HUBB",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "POWL",
+            "bucket": "power_equipment",
+            "reason": "power distribution, backup power, switchgear, and thermal-management equipment demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "CEG",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "VST",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "NRG",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "TLN",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "BE",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "OKLO",
+            "bucket": "energy_supply",
+            "reason": "incremental electricity and firm-power demand from AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "NVDA",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "AMD",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "AVGO",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "MRVL",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "ANET",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "MU",
+            "bucket": "chips_networking",
+            "reason": "accelerator, memory, switching, and networking content for AI workloads",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "GLW",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "APH",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "LITE",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "COHR",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.68
+          },
+          {
+            "ticker": "BELFB",
+            "bucket": "optics_cable_connectivity",
+            "reason": "fiber, optical components, connectors, and high-speed cabling inside AI data centers",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "DLR",
+            "bucket": "data_center_reits",
+            "reason": "leased data-center capacity and colocation demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "EQIX",
+            "bucket": "data_center_reits",
+            "reason": "leased data-center capacity and colocation demand",
+            "confidence": 0.6
+          },
+          {
+            "ticker": "IRM",
+            "bucket": "data_center_reits",
+            "reason": "leased data-center capacity and colocation demand",
+            "confidence": 0.6
+          }
+        ],
+        "training_label": null
+      },
+      {
+        "theme_id": "data_center_ai_infrastructure",
+        "item_index": 26,
+        "matched_patterns": [
+          "data center"
+        ],
+        "trigger": {
+          "source": "finnhub_company",
+          "title": "Oracle Stock Shows Where An AI Bubble Would Burst",
+          "url": "https://finnhub.io/api/news?id=3fd5a7f079eded527459bd7b63adb1b17dc412233818a6715801e16ee444e6f0",
+          "published_at": "2026-12-28",
+          "tickers": [
+            "NOW"
+          ]
+        },
+        "generated_beneficiaries": [],
+        "training_label": null
+      },
+      {
+        "theme_id": "data_center_ai_infrastructure",
+        "item_index": 49,
+        "matched_patterns": [
+          "ai infrastructure"
+        ],
+        "trigger": {
+          "source": "google_news",
+          "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXRCSlFaSEdSenJRYVFaQ0hOYjFIejlOMnczRUxKVlMyRHNYOVl6emsyN05FZktoZVE1Q0ZPRkdScUZJczU0V1U0MDRaRTRKZnFzWVhxdEw5N0tkYUFIRFhtUjdlRkdDRFZ0bXNHUVpMVjhhNXByaHFBc3ByOFJSdkdfRVBnSHJRRFlaVmk4RkVnaDNwakZjaDNB?oc=5",
+          "published_at": "2026-12-22",
+          "tickers": [
+            "COHR"
+          ]
+        },
+        "generated_beneficiaries": [],
+        "training_label": null
+      }
+    ],
     "artifact": "/Users/antonis/Projects/bull-scouter/data/gpt_news_discovery/latest.json"
   },
-  "markdown": "# Portfolio news scan complete\n\nGenerated: 2026-12-16T15:20:04.002755+00:00\nPortfolio as of: 2026-08-12T12:24:26Z\n\nFound 0 held-position news events across 0 tickers: none.\n\n## Daily Analysis - My Stocks\n\nOutcome tracking: every 5 trading days. Judge every active pick every 5 trading days, append a new outcome snapshot, and keep the original pick_score immutable.\n\n## Daily Analysis - General\nGeneral analysis is macro-first: 8 macro headline(s), 0 macro event(s), 0 direct company event(s), 0 generated read-through candidate(s), 0 read-through theme observation(s), ThetaData status=ok.\n\n### Macro Climate\nMarket price snapshot: SPY 692.27 (+0.54% last close); WTI oil 78.03 (+2.56% last close); Gold 3663.30 (-2.00% last close) 8 macro headline(s) cover rates, geopolitics, oil, gold, or broad market climate. Deterministic macro tone: mixed.\n- Price snapshot: Market price snapshot: SPY 692.27 (+0.54% last close); WTI oil 78.03 (+2.56% last close); Gold 3663.30 (-2.00% last close)\nMacro headlines:\n- Producer price data adds to Wall Street's rate worries - Yahoo Finance (2026-12-15)\n- Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool (2026-12-15)\n- Longest Negative Market Signal Since 2018: How The Fed Will Unlock The Next Big Breakout - Seeking Alpha (2026-12-15)\n- Tom Lee Says Wall Street Is \u2018Over-Correcting\u2019 On Fed Rate Hike Fears \u2014 He Is Still \u2018Buying The AI Dip\u2019 - Stocktwits (2026-12-16)\n- Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters (2026-12-16)\n- Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - CNBC (2026-12-15)\n\n### ThetaData Market Breadth\nLatest confirmed scan: 2026-08-12 status=ok scanned_tickers=0 min_total_volume=500\nBreadth: tone=mixed bullish=0 bearish=0 neutral=0 weighted_p/c=None avg_flow_v2=None held_bullish=0 held_bearish=0\n\n## Held Position Updates\n\n## Connecting Opportunities\n\n## Watch Items\n\n## Caveats\n- LLM oracle unavailable; deterministic fallback used.\n",
+  "markdown": "# Portfolio news scan complete\n\nGenerated: 2026-12-28T15:20:05.833454+00:00\nPortfolio as of: 2026-08-12T12:24:26Z\n\nFound 0 held-position news events across 0 tickers: none.\n\n## Daily Analysis - My Stocks\n\nOutcome tracking: every 5 trading days. Judge every active pick every 5 trading days, append a new outcome snapshot, and keep the original pick_score immutable.\n\n## Daily Analysis - General\nGeneral analysis is macro-first: 2 macro headline(s), 0 macro event(s), 0 direct company event(s), 15 generated read-through candidate(s), 3 read-through theme observation(s), ThetaData status=ok.\n\n### Macro Climate\nMarket price snapshot: SPY 735.46 (-0.64% last close); WTI oil 80.79 (-0.17% last close); Gold 3605.10 (-1.14% last close) 2 macro headline(s) cover rates, geopolitics, oil, gold, or broad market climate. Deterministic macro tone: mixed.\n- Price snapshot: Market price snapshot: SPY 735.46 (-0.64% last close); WTI oil 80.79 (-0.17% last close); Gold 3605.10 (-1.14% last close)\nMacro headlines:\n- Stock Market Today: Trump Demands Rate Cuts, but Fed Isn\u2019t In the Mood - 24/7 Wall St. (2026-12-21)\n- Market Movers blog: US markets begin fresh rally despite rise in inflation - Investment Week (2026-12-23)\n\n### ThetaData Market Breadth\nLatest confirmed scan: 2026-08-12 status=ok scanned_tickers=0 min_total_volume=500\nBreadth: tone=mixed bullish=0 bearish=0 neutral=0 weighted_p/c=None avg_flow_v2=None held_bullish=0 held_bearish=0\n\n### Read-Through Themes\n- Theme data_center_ai_infrastructure: trigger=Jefferies says this company will be the backbone of the 2027 AI ecosystem beneficiaries=ACM:builders_engineering, PWR:builders_engineering, MTZ:builders_engineering, J:builders_engineering, ETN:power_equipment, VRT:power_equipment, GEV:power_equipment, HUBB:power_equipment, POWL:power_equipment, CEG:energy_supply, VST:energy_supply, NRG:energy_supply\n- Theme data_center_ai_infrastructure: trigger=Oracle Stock Shows Where An AI Bubble Would Burst beneficiaries=\n- Theme data_center_ai_infrastructure: trigger=COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall - Yahoo Finance beneficiaries=\nGenerated candidates require follow-up confirmation:\n- GEV: confidence=0.68 bucket=power_equipment - power distribution, backup power, switchgear, and thermal-management equipment demand\n- NVDA: confidence=0.68 bucket=chips_networking - accelerator, memory, switching, and networking content for AI workloads\n- AVGO: confidence=0.68 bucket=chips_networking - accelerator, memory, switching, and networking content for AI workloads\n- COHR: confidence=0.68 bucket=optics_cable_connectivity - fiber, optical components, connectors, and high-speed cabling inside AI data centers\n- ACM: confidence=0.6 bucket=builders_engineering - engineering, construction, and electrical contracting demand from data-center buildouts\n- ETN: confidence=0.6 bucket=power_equipment - power distribution, backup power, switchgear, and thermal-management equipment demand\n- HUBB: confidence=0.6 bucket=power_equipment - power distribution, backup power, switchgear, and thermal-management equipment demand\n- TLN: confidence=0.6 bucket=energy_supply - incremental electricity and firm-power demand from AI data centers\n\n## Held Position Updates\n\n## Connecting Opportunities\n\n## Watch Items\n\n## Caveats\n- LLM oracle unavailable; deterministic fallback used.\n",
   "artifacts": {
     "oracle_json": "/Users/antonis/Projects/bull-scouter/data/portfolio_news_oracle/latest.json",
     "oracle_markdown": "/Users/antonis/Projects/bull-scouter/data/portfolio_news_oracle/latest.md",
